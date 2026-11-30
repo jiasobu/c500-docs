@@ -2,6 +2,11 @@
 
 After model import, the system automatically evaluates its machinability, identifies geometric features such as planar surfaces, holes, pockets, slots, contours, bosses, islands, chamfers, and curved surfaces, and generates a manufacturability analysis report.
 
-By reviewing the report, users can identify potential machining risks in advance, obtain corresponding recommendations, and optimize machining strategies to improve machining safety and accuracy.
+<div class="c500-callout c500-callout-note" style="position:relative;border:1px solid #2e9d62;border-left:6px solid #2e9d62;border-radius:3px;margin:22px 0 16px;padding:16px 18px 12px;background:#fff;">
+<div style="position:absolute;top:-14px;left:10px;background:#fff;border:1px solid #2e9d62;border-radius:2px;padding:2px 10px;color:#2e9d62;font-weight:700;line-height:22px;">ⓘ Note</div>
+<div style="padding-top:2px;line-height:1.75;color:#333;">Before machining, review the manufacturability analysis report to identify potential machining risks in advance and optimize the machining plan based on the recommended actions, improving machining safety and accuracy.</div>
+</div>
 
-![](https://docs.worksbase.com/neststudio/%E8%8B%B1%E6%96%87/%E5%8F%AF%E5%88%B6%E9%80%A0%E6%80%A7%E5%88%86%E6%9E%90%E6%8A%A5%E5%91%8A-en.png)<!-- publication-image: {width=12cm} -->
+
+<p align="center"><img src="https://docs.worksbase.com/neststudio/英文/可制造性分析报告-en.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
+
