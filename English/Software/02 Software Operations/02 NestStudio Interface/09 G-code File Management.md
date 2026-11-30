@@ -52,7 +52,7 @@ Import Methods:
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">6</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Function Operations</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;"><ol><li>Set Work Zero: Set the workpiece zero for the selected machining file. Once set, "Centered" will appear in the upper-right corner of the file. If the workpiece zero is set for another file before machining, the zero coordinates previously set for the first file will be overwritten.</li><li>Laser Tracing: Enabled by default. The system will automatically perform laser edge finding after setting the workpiece zero point.</li><li>Start Processing: : Click <b>Start Prpcessing</b> to send the machining file to the device and begin machining.</li></ol></td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;"><ol><li>Set Work Zero: Set the workpiece zero for the selected machining file. Once set, "Centered" will appear in the upper-right corner of the file. If the workpiece zero is set for another file before machining, the zero coordinates previously set for the first file will be overwritten.</li><li>Laser Tracing: Enabled by default. The system will automatically perform laser edge finding after setting the workpiece zero point.</li><li>Start Processing: Click <b>Start Prpcessing</b> to send the machining file to the device and begin machining.</li></ol></td>
 </tr>
 </tbody></table>
 
