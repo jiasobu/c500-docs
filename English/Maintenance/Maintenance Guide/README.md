@@ -1,6 +1,6 @@
 # Maintenance Guide
 
-## 6.1 Daily Maintenance
+## Daily Maintenance
 
 Complete the following maintenance items after each use unless otherwise specified. If any component becomes dirty, clean it promptly following the applicable instructions.
 
@@ -16,7 +16,7 @@ Complete the following maintenance items after each use unless otherwise specifi
 | X/Z-axis bellows | After each use | Clean and visually inspect the bellows. Pay particular attention to cleaning the side areas of the Y axis. |
 | Spray adhesive on the work platform | After each use | Use a dedicated adhesive remover. Do not spray the remover onto the machine enclosure. Use only a plastic scraper to remove adhesive; never use a metal scraper. |
 
-## 6.2 Periodic Maintenance
+## Periodic Maintenance
 
 Perform periodic maintenance based on the machine’s total operating hours. Remove machining chips from the surrounding areas at the same time.
 
