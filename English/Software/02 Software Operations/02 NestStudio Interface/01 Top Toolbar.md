@@ -18,7 +18,7 @@ Click **Menu > Open Project** to select the file, or click the **Open** button i
 
 **Save Project**
 
-Click **Save Project** to open a pop-up window. Users can choose to save the project file to either local computer or cloud storage.
+Click **Save Project** to open a pop-up window. Users can choose to save the project file to either local computer.
 
 
 **Save Project As**
