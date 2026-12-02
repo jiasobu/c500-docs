@@ -4,9 +4,10 @@ After importing a file, tap **Files** to access the Machining Control page. The 
 
 **Left-Side Module**
 
-![](../../../../assets/nestpad/加工管控-左侧模块-en.png)<!-- publication-image: {width=8cm} -->
+![](../../../../assets/nestpad/%E5%8A%A0%E5%B7%A5%E7%AE%A1%E6%8E%A7-%E5%B7%A6%E4%BE%A7%E6%A8%A1%E5%9D%97-en.png)<!-- publication-image: {width=8cm} -->
 
 <!-- mdwb:figure id=1871a960c988132c -->
+**Left-Side Module**
 <!-- /mdwb:figure -->
 
 
@@ -22,9 +23,10 @@ After importing a file, tap **Files** to access the Machining Control page. The 
 
 **Right-Side Module**
 
-![](../../../../assets/nestpad/加工管控-右侧模块-en.png)<!-- publication-image: {width=8cm} -->
+![](../../../../assets/nestpad/%E5%8A%A0%E5%B7%A5%E7%AE%A1%E6%8E%A7-%E5%8F%B3%E4%BE%A7%E6%A8%A1%E5%9D%97-en.png)<!-- publication-image: {width=8cm} -->
 
 <!-- mdwb:figure id=a4920ccedfbdf506 -->
+**Right-Side Module**
 <!-- /mdwb:figure -->
 
 

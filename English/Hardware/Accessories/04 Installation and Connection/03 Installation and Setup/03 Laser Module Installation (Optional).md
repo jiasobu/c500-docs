@@ -7,7 +7,7 @@ This machine supports an optional 5 W laser module for laser engraving. It is su
 ![](../../../../../assets/Component_Introduction_annotated-4f284401c07b.png)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=05b4a7e607c7106d -->
-Figure 4-11 Laser Module Installation (Optional)
+**Figure 4-11 Laser Module Installation (Optional)**
 <!-- /mdwb:figure -->
 
 
@@ -57,6 +57,7 @@ Manually adjust the laser module position to align the laser focus with the work
 
 
 > [!danger] Danger
+>
 > - The laser module generates high temperatures and high-intensity laser radiation during operation. Do not look directly into the laser emission port. Always wear dedicated laser safety goggles during operation.
 > - When processing flammable or explosive materials, take fire and explosion prevention measures in advance and prepare fire extinguishing machine on site.
 
@@ -67,7 +68,8 @@ Manually adjust the laser module position to align the laser focus with the work
 > - Clean the surface of the focusing lens regularly using a dedicated cleaning cloth. Do not scrape the lens with hard objects to avoid damage.
 > - If the laser module fails to start, shows abnormal laser output, or has poor electrical contact, stop the machine and disconnect the power immediately. Contact professional personnel for maintenance.
 
-> [!note] Notice
+> [!note] Note
+>
 > - Turn off the machine power when the laser module is not in use for an extended period. Avoid impact or dropping during transportation.
 
 

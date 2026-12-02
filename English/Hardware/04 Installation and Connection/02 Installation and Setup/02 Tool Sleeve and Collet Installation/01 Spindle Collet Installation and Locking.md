@@ -13,6 +13,7 @@
 
 ![](../../../../../assets/Place_the_collet-2674fc75cafa.png)<!-- publication-image: {width=8cm} -->
 
-> [!note] Notice  
+> [!note] Note  
+>
 > Regular collet maintenance is recommended. After removing the collet, clean the collet and the spindle taper bore with alcohol. After cleaning, apply a thin layer of grease to the taper bore surface, and then reinstall the collet.
 

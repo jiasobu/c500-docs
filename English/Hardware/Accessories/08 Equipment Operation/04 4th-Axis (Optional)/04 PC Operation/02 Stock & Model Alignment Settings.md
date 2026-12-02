@@ -7,5 +7,6 @@ When the alignment mode is switched, the software automatically translates the m
 For batch machining of long bar stock, Center Alignment is recommended. For single-side machining, Left Alignment or Right Alignment can be selected to reserve space for clamping.
 
 > [!note] Note  
+>
 > After setting the alignment mode, make sure the entire model is within the stock boundary. If the model extends beyond the stock boundary, an overcut error may be reported when generating the toolpath.
 

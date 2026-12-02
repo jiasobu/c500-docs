@@ -7,6 +7,6 @@ Click **Academy** in the community navigation bar or visit <https://www.worksbas
 ![](../../../../../assets/Academy-5c6482d85836.png)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=0d96de861df6b824 -->
-Figure 10-2 Academy
+**Figure 10-2 Academy**
 <!-- /mdwb:figure -->
 

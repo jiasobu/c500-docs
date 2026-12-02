@@ -12,7 +12,7 @@
 ![](../../../../../assets/Tool_Setting-68850aa89c06.jpg)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=a884dfaaa3844be6 -->
-图 8-1 RFID 标签与刀具绑定
+**图 8-1 RFID 标签与刀具绑定**
 <!-- /mdwb:figure -->
 
 

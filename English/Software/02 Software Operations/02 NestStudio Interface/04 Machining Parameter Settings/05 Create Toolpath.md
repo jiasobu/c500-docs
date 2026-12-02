@@ -10,9 +10,10 @@ In the Create Toolpath settings dialog, machining parameters can be adjusted as 
 - **Basic Parameters**: If the default One-Click Smart Machining parameters have not been modified, the system will generate the toolpath using the recommended parameters.
 - **Adjust Machining Parameters**: The toolpath is generated based on the updated machining parameters.
 
-> [!note] Notice
+> [!note] Note
 >
 > Toolpath generation will fail under the following conditions:
+>
 > - The model exceeds the machinable area of the material.
 > - The model exceeds the workbench dimensions or machine travel limits.
 > - No model has been imported into the workbench.
@@ -21,12 +22,22 @@ In the Create Toolpath settings dialog, machining parameters can be adjusted as 
 
 ![](https://docs.worksbase.com/neststudio/%E8%8B%B1%E6%96%87/oneclick-smartpath-en.png)<!-- publication-image: {width=12cm} -->
 
+<!-- mdwb:figure id=e9a3451d7bdc159a -->
+**One-Click SmartPath**
+<!-- /mdwb:figure -->
+
+
 
 **Machining Mode Settings**
 
 The machining mode is enabled by default with the Pocketing Mode, which allows to configure the pocketing support parameters. When disabled, the system switches to Outside-to-Inside Milling Mode.
   
 ![](https://docs.worksbase.com/neststudio/%E8%8B%B1%E6%96%87/machining-mode-settings-en.png)<!-- publication-image: {width=12cm} -->
+
+<!-- mdwb:figure id=e38befd19938d1c9 -->
+**Machining Mode Settings**
+<!-- /mdwb:figure -->
+
   
 
 **Automatic Face Flipping**

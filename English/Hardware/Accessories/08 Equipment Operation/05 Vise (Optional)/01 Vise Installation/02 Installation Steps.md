@@ -26,9 +26,11 @@
 
 
 > [!caution] Caution  
+>
 > - Fully tighten the vise mounting screws, especially when machining heavy workpieces. A loose vise may cause the workpiece to be ejected and create a safety hazard.  
 > - Ensure that the workpiece is securely clamped. Do not apply excessive clamping force, as this may deform the workpiece.  
 > - After machining, release the vise promptly. Remove debris, chips, and residual liquid from the vise jaws and worktable surface.
 
 > [!note] Note  
+>
 > If the vise will not be used for an extended period, use an air gun to remove residual chips from the vise body, jaws, and lead screw. Apply anti-rust oil evenly, then place the vise back in its packaging box and store it in a sealed condition.

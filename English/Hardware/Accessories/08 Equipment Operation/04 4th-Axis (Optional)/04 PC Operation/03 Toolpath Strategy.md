@@ -18,6 +18,7 @@ In Toolpath Strategy, users can select 01 Rotation Relief and set the related pa
 
 
 > [!note] Note  
+>
 > At least one tool must be installed before generating a relief toolpath. For better machining results, use separate tools for roughing and finishing.
 
 

@@ -9,7 +9,8 @@ Click **Import** to select the type of file to be imported:
 * Import Program: The system automatically redirects to the Device Status page.
 
 
-> [!note] Notice
+> [!note] Note
+>
 > Users can also drag and drop target files directly from their desktop into the software workspace for a quick import.
 
 

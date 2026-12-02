@@ -13,6 +13,6 @@ Common 4th-Axis toolpath settings include Material Size(mm), Stock & Model Align
 ![](../../../../../../assets/4th_Axis_Toolpath-95135c4b43b0.png)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=67f3540a987658e2 -->
-Figure 8-11 PC Operation
+**Figure 8-11 PC Operation**
 <!-- /mdwb:figure -->
 

@@ -4,7 +4,7 @@
 ![](../../../../assets/Key_Components1_4-6e8d3220cda4.jpg)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=2e99c09d71ac89db -->
-Figure 4-1 Key Components
+**Figure 4-1 Key Components**
 <!-- /mdwb:figure -->
 
 
@@ -19,7 +19,7 @@ Figure 4-1 Key Components
 ![](../../../../assets/Key_Components56_annotated-864273a3f8a2.png)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=9aad887d395d59b4 -->
-Figure 4-2 Key Components
+**Figure 4-2 Key Components**
 <!-- /mdwb:figure -->
 
 

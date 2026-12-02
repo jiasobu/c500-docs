@@ -3,7 +3,7 @@
 
 On the Prepare page, click **Model** in the process tree on the left or on the workbench to open the **Model** Settings panel. Adjust the model's dimensions, position, rotation, and alignment as needed.
 
-> [!note] Notice
+> [!note] Note
 > 
 > To resize the model proportionally along the X, Y, and Z axes, enable **Lock Aspect Ratio** to preserve its original proportions.
 

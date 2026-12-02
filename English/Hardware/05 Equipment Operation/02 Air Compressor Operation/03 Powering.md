@@ -5,7 +5,7 @@
 ![](../../../../assets/Startup-08531cd22091.jpg)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=e476f9efde24ad69 -->
-Figure 8-10 Powering
+**Figure 8-10 Powering**
 <!-- /mdwb:figure -->
 
 

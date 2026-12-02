@@ -132,6 +132,7 @@ Prepare the following materials and tools:
 - 10 mm wrench or socket wrench
 
 > [!note] T-Slot Bolt Orientation
+>
 > T-slot bolts are used to tighten and secure the clamps. Insert each T-shaped head lengthwise into a T-slot on the worktable, move it to the appropriate position, rotate it 90°, and then tighten the flange nut.
 
 ### Side Clamp Installation
@@ -228,6 +229,7 @@ The following image shows the complete installation of the flat panel clamps, st
 | 3 | Auxiliary Spacer Block |
 
 > [!caution] Caution
+>
 > - Tighten the mounting screws with appropriate force. Do not over-tighten them, as this may damage the threads on the worktable, clamps, or clamp plates.
 > - Ensure that the clamp plates remain parallel after installation to prevent uneven clamping force or machining position deviations.
 > - Avoid damaging the workpiece surface directly with the clamp plates. If necessary, place a soft cloth or protective pad at the contact points.

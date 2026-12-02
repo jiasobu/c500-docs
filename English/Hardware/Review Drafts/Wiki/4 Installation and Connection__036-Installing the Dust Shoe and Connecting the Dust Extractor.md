@@ -7,12 +7,14 @@ The Dust Shoe must be used with an external dust extractor. It collects dust and
 ![](../../../../assets/Compatibility_Restrictions-57c9084099e2.png)<!-- publication-image: {width=5cm gap=3cm} --> ![](../../../../assets/Universal_Hose_Adapter_Dimensions-54663160f527.png)<!-- publication-image: {width=4cm} -->
 
 > [!caution] Caution
+>
 > - The Dust Shoe must be used with an external dust extractor. The included Universal Hose Adapter fits four common dust extractor hose sizes.
 > - Do not use the Dust Shoe with machining accessories such as the Electric Vise, 4th-Axis Module, or Fixture Kit.
 
 ![](../../../../assets/Applicable_Materials-99a9ec0d44b6.png)<!-- publication-image: {width=5cm} --> ![](../../../../assets/Maximum_Cutting_Depth-ce11f647b98f.png)<!-- publication-image: {width=5cm} -->
 
 > [!caution] Caution
+>
 > - The Dust Shoe is suitable for machining wood, plastic, and aluminum sheets. Do not use cutting fluid when machining aluminum.
 > - With the Dust Shoe installed, the maximum cutting depth is 20 mm. Remove the Dust Shoe before machining if the cutting depth exceeds 20 mm.
 

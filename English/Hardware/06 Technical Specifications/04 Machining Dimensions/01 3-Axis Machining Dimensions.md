@@ -6,7 +6,7 @@
 ![](../../../../assets/Machining_Dimensions_X.jpg)<!-- publication-image: {width=8cm} -->
 
 <!-- mdwb:figure id=9d298c3408f23342 -->
-Figure 9-1 3-Axis Machining Dimensions
+**Figure 9-1 3-Axis Machining Dimensions**
 <!-- /mdwb:figure -->
 
 
@@ -16,7 +16,7 @@ Figure 9-1 3-Axis Machining Dimensions
 ![](../../../../assets/Machining_Dimensions_Y.jpg)<!-- publication-image: {width=8cm} -->
 
 <!-- mdwb:figure id=d45e8427fedf2906 -->
-Figure 9-2 3-Axis Machining Dimensions
+**Figure 9-2 3-Axis Machining Dimensions**
 <!-- /mdwb:figure -->
 
 
@@ -25,6 +25,6 @@ Figure 9-2 3-Axis Machining Dimensions
 ![](../../../../assets/Machining_Dimensions_ToolUPload.jpg)<!-- publication-image: {width=8cm} -->
 
 <!-- mdwb:figure id=e1a464143000ed42 -->
-Figure 9-3 3-Axis Machining Dimensions
+**Figure 9-3 3-Axis Machining Dimensions**
 <!-- /mdwb:figure -->
 

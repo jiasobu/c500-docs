@@ -167,10 +167,12 @@ The device supports independent rotation settings for the Monitoring Camera and 
 
 3. Adjust the image until its orientation matches the machine's physical orientation, then tap **Confirm** to save the settings. The settings are saved permanently and remain in effect even after the machine restarts.
    
-   > [!note] Notice
+   > [!note] Note
    > 
    > The two cameras have independent rotation settings. Adjusting one camera does not affect the other.
+   >
    > After replacing, removing, reinstalling, or repositioning the camera, it is recommended to check and recalibrate its rotation direction.
+   >
    > All vision-based functions (e.g., workpiece centering, object detection, and QR code recognition) use these rotation settings.
    
 #### L-Shaped Locating Fixture Calibration
@@ -211,10 +213,12 @@ Execute the L-shaped locating fixture calibration only after all the above condi
    > [!caution] Caution
    >
    > The L-shaped locating fixture must be recalibrated after initial installation, reinstallation, or any change in its position.
+   >
    > Calibration involves automatic machine movements. Do not move the fixture or touch the probe during calibration to prevent probing failures or collisions.
+   >
    > If an alarm, anomaly, or manual stop occurs during calibration, troubleshoot the issue and confirm equipment safety before restarting the calibration.
 
-   > [!note] Notice
+   > [!note] Note
    > 
    > Calibration parameters will be saved automatically. Directly view the corresponding fixture calibration data for both CNC and Laser modes.
 
@@ -248,7 +252,7 @@ Before calibration, please confirm the following conditions are met:
    >
    > Do not touch the spindle, cut power, or forcibly stop the device during calibration.
 
-   > [!note] Notice
+   > [!note] Note
    > 
    > Recalibrate the soft limits after removing and reinstalling the spindle, readjusting the machine, or any collision.
 

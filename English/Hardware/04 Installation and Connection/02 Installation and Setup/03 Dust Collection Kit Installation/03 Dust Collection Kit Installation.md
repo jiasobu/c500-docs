@@ -15,6 +15,7 @@ Before installation, confirm that all dust collection kit components are include
 2.  Install the brush bracket at the upper-left corner of the worktable, then tighten the thumb screw.
 
 > [!caution] Caution
+>
 > With the dust collection brush installed, only workpieces with a maximum surface height difference of 20 mm or less can be machined. If the height difference exceeds this range, remove the dust collection brush before machining.
 
 3. Insert the L-shaped adapter into the round opening at the upper-right side of the machine enclosure, then secure it with the locking nut.
