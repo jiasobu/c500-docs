@@ -2,7 +2,8 @@
 
 Users can review the generated G-code information on the preview page, including toolpaths, materials, and tooling information.
 
-> [!note] Notice
+> [!note] Note
+>
 > Ensure that the tools and stock material are properly installed and positioned inside the machine before starting machining.
 
 For advanced review or file export, use the following workflows:

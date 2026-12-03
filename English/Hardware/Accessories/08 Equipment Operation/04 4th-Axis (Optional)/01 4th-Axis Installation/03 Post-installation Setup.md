@@ -1,6 +1,7 @@
 #### Post-installation Setup
 
 > [!caution] Caution  
+>
 > The 4th-Axis hardware does not support hot plugging. Do not plug or unplug the aviation connector while the machine is powered on.
 
 1. Start the machine and enter the control system. Under normal conditions, the machine automatically detects the 4th-Axis during the power-on self-check, and the 4th-Axis control function will appear on the NestPad interface. If the function is not displayed, check whether the wiring and 4th-Axis firmware are normal.

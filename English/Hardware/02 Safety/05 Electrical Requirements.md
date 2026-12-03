@@ -2,6 +2,7 @@
 
 
 > [!danger] DANGER
+>
 > All accessories do not support hot plugging. Do not install, remove, connect, or disconnect any accessory while the machine is powered on. Ensure the machine is powered off before operation. Failure to follow these instructions can result in personal injury or equipment damage.
 
 

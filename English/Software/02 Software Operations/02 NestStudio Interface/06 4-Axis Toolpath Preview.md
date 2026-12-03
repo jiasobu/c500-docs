@@ -7,6 +7,6 @@ After toolpath generation is completed, the system automatically switches to the
 ![](../../../../assets/4-Axis_Toolpath_Preview-580d2552dbf9.jpg)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=a97a63108ba30ec7 -->
-Figure 6-17 4-Axis Toolpath Preview
+**Figure 6-17 4-Axis Toolpath Preview**
 <!-- /mdwb:figure -->
 

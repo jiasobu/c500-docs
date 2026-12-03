@@ -13,6 +13,6 @@ Therefore, under these conditions, the maximum machinable diameter in 4-axis mod
 ![](../../../../../assets/FAQ1-9831d31ebf88.png)<!-- publication-image: {width=5cm} --> ![](../../../../../assets/FAQ2-31e76950891b.png)<!-- publication-image: {width=8.5cm} -->
 
 <!-- mdwb:figure id=54b1c1d6c21aff24 -->
-Figure 9-7 Maximum Machinable Diameter in 4-Axis Mode
+**Figure 9-7 Maximum Machinable Diameter in 4-Axis Mode**
 <!-- /mdwb:figure -->
 

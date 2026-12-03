@@ -5,6 +5,6 @@ When using the software for the first time, click **Register** to create an acco
 ![](../../../../../assets/Register-754bb0083b92.png)<!-- publication-image: {width=6cm} -->
 
 <!-- mdwb:figure id=55f7ddc68cb128a7 -->
-Figure 6-28 Register
+**Figure 6-28 Register**
 <!-- /mdwb:figure -->
 

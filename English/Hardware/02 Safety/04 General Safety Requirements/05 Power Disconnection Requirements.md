@@ -9,5 +9,6 @@ Follow the steps below to safely disconnect the machine from the power supply in
 4. When it is safe to do so, disconnect the machine from the power supply by unplugging the power cord. Qualified electrical personnel must use appropriate test equipment to verify the absence of hazardous voltage.
 
 > [!danger] Danger
+>
 > The E-stop button does not disconnect the machine from the power supply. Residual voltage may remain inside the machine even after the power supply has been disconnected. Do not touch internal electrical components until the absence of hazardous voltage has been verified.
   

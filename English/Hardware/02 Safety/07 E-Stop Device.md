@@ -5,6 +5,7 @@
 The red E-Stop button is located on the front right side of the machine, to the right of the touchscreen. When pressed, the system immediately cuts off power to the moving components, stops all axis motion, turns off the laser output, and triggers an alarm.
 
 > [!note] Note  
+>
 > The E-Stop on the MPG Handwheel can work together with the E-Stop on the main unit. Pressing either E-Stop will trigger the emergency stop function of the machine.
 
 **Use Cases**

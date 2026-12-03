@@ -14,7 +14,7 @@ After the device is powered on and self-check is completed, enter the main syste
 ![](../../../../../assets/Tool_Setting-68850aa89c06.jpg)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=4b2026be7f87a7b4 -->
-Figure 8-1 RFID Tag and Tool Binding
+**Figure 8-1 RFID Tag and Tool Binding**
 <!-- /mdwb:figure -->
 
 

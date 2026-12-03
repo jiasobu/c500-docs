@@ -3,7 +3,7 @@
 ![](../../../../assets/External_Ports1_8-bd94b2cbb970.jpg)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=993c040079c2723c -->
-Figure 4-3 External Ports
+**Figure 4-3 External Ports**
 <!-- /mdwb:figure -->
 
 
@@ -21,7 +21,7 @@ Figure 4-3 External Ports
 ![](../../../../assets/External_Ports9_10-d4b6cf373d2d.jpg)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=a6497f67d1c2761c -->
-Figure 4-4 External Ports
+**Figure 4-4 External Ports**
 <!-- /mdwb:figure -->
 
 
@@ -37,7 +37,7 @@ Figure 4-4 External Ports
 ![](../../../../assets/External_Ports11-acd4e4e8391e.jpg)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=2bbbc3cb0b3b4dcc -->
-Figure 4-5 External Ports
+**Figure 4-5 External Ports**
 <!-- /mdwb:figure -->
 
 
@@ -48,7 +48,7 @@ Figure 4-5 External Ports
 ![](../../../../assets/External_Ports12-afbea26c813b.jpg)<!-- publication-image: {width=12cm} -->
 
 <!-- mdwb:figure id=3ea8b50c26a1575f -->
-Figure 4-6 External Ports
+**Figure 4-6 External Ports**
 <!-- /mdwb:figure -->
 
 

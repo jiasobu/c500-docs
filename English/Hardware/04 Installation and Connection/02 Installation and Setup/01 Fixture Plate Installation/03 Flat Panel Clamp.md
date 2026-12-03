@@ -21,6 +21,7 @@ Before installation, prepare the following materials and tools: flat panel clamp
 
 
 > [!caution] Caution
+>
 > - Tighten the mounting screws with appropriate force. Do not over-tighten them, as this may damage the threads on the worktable or clamp plates.  
 > - Ensure the clamp plates remain parallel after installation to prevent uneven clamping force or machining deviation.  
 > - Avoid direct contact between the clamp plates and the workpiece. Use a soft cloth or protective pad to prevent surface scratches.

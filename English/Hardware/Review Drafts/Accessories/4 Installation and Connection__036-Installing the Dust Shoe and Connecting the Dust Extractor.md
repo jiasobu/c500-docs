@@ -5,6 +5,7 @@ The Dust Shoe must be used with an external dust extractor. It collects dust and
 ## Notes
 
 > [!caution] Caution
+>
 > - The Dust Shoe must be used with an external dust extractor. The included Universal Hose Adapter fits four common dust extractor hose sizes.
 > - Do not use the Dust Shoe with machining accessories such as the Electric Vise, 4th-Axis Module, or Fixture Kit.
 > - The Dust Shoe is suitable for machining wood, plastic, and aluminum sheets. Do not use cutting fluid when machining aluminum.

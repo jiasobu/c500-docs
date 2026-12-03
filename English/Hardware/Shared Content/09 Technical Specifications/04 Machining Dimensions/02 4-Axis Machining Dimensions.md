@@ -9,7 +9,7 @@ When clamping Φ80 mm stock, the maximum machinable diameter is Φ100 mm, and th
 ![](../../../../../assets/Machinable_Area_1-306c167e0a9c.png)<!-- publication-image: {width=10cm} -->
 
 <!-- mdwb:figure id=265bb2f3d5bb053f -->
-Figure 9-4 4-Axis Machining Dimensions
+**Figure 9-4 4-Axis Machining Dimensions**
 <!-- /mdwb:figure -->
 
 
@@ -20,7 +20,7 @@ When the tool magazine is placed on the X-axis right side and the tailstock cent
 ![](../../../../../assets/Machinable_Area_2-fd7b7992386d.png)<!-- publication-image: {width=10cm} -->
 
 <!-- mdwb:figure id=49c7e5f5ab8d5102 -->
-Figure 9-5 4-Axis Machining Dimensions
+**Figure 9-5 4-Axis Machining Dimensions**
 <!-- /mdwb:figure -->
 
 
@@ -33,6 +33,6 @@ When the tool magazine is placed on the X-axis right side and the tailstock cent
 ![](../../../../../assets/Machinable_Area_3-dcf4e66046ae.png)<!-- publication-image: {width=10cm} -->
 
 <!-- mdwb:figure id=0890427d2aca4ac1 -->
-Figure 9-6 4-Axis Machining Dimensions
+**Figure 9-6 4-Axis Machining Dimensions**
 <!-- /mdwb:figure -->
 

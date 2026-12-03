@@ -3,6 +3,7 @@
 The MPG handwheel is used for precise manual control of the machine and can assist with tool setting, workpiece positioning, and other operations.
 
 > [!danger] DANGER
+>
 > The MPG handwheel does not support hot plugging. Ensure the machine is powered off before connecting or disconnecting the MPG handwheel. Do not plug or unplug the MPG handwheel while the machine is powered on.
 
 **Installation Steps**
