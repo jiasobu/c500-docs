@@ -117,5 +117,7 @@
       "draft": false
     }
   ],
-  "explicitBilingualPairs": true
+  "explicitBilingualPairs": true,
+  "githubExcludedFiles": [],
+  "contentsSource": "中文/完整目录.md"
 }

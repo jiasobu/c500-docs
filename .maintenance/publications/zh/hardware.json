@@ -127,86 +127,6 @@
       "draft": false
     },
     {
-      "id": "n0015",
-      "pairId": "pair-8e507e5d65c580d1f07e8b1fe71b5046",
-      "parentId": null,
-      "level": 1,
-      "order": 7,
-      "title": "附录",
-      "file": "中文/硬件/07 附录/07 附录.md",
-      "draft": false
-    },
-    {
-      "id": "n0016",
-      "pairId": "pair-3f8d602d48ae25cf9b7c4ef9bee4997c",
-      "parentId": "n0015",
-      "level": 2,
-      "order": 0,
-      "title": "术语表",
-      "file": "中文/硬件/07 附录/01 术语表.md",
-      "draft": false
-    },
-    {
-      "id": "n0017",
-      "pairId": "pair-1d79a946bb7e7e20be3cfe15249f4538",
-      "parentId": "n0015",
-      "level": 2,
-      "order": 1,
-      "title": "资源与支持",
-      "file": "中文/硬件/07 附录/02 资源与支持/02 资源与支持.md",
-      "draft": false
-    },
-    {
-      "id": "n0018",
-      "pairId": "pair-5648ac671dff2071bb4586bcefdc30cd",
-      "parentId": "n0017",
-      "level": 3,
-      "order": 0,
-      "title": "社区与学院访问",
-      "file": "中文/硬件/07 附录/02 资源与支持/01 社区与学院访问.md",
-      "draft": false
-    },
-    {
-      "id": "n0019",
-      "pairId": "pair-ab6543e1536d7436769806d65149447b",
-      "parentId": "n0017",
-      "level": 3,
-      "order": 1,
-      "title": "PC 端访问",
-      "file": "中文/硬件/07 附录/02 资源与支持/02 PC 端访问/02 PC 端访问.md",
-      "draft": false
-    },
-    {
-      "id": "n0020",
-      "pairId": "pair-0547b749f05c0a86d84d62524d70ec6e",
-      "parentId": "n0019",
-      "level": 4,
-      "order": 0,
-      "title": "用户社区",
-      "file": "中文/硬件/07 附录/02 资源与支持/02 PC 端访问/01 用户社区.md",
-      "draft": false
-    },
-    {
-      "id": "n0021",
-      "pairId": "pair-540664f288290e2ce68cd6d0d9b70ca4",
-      "parentId": "n0019",
-      "level": 4,
-      "order": 1,
-      "title": "在线学院",
-      "file": "中文/硬件/07 附录/02 资源与支持/02 PC 端访问/02 在线学院.md",
-      "draft": false
-    },
-    {
-      "id": "n0022",
-      "pairId": "pair-b61a043e2645fc23978666e39b2269d7",
-      "parentId": "n0015",
-      "level": 2,
-      "order": 2,
-      "title": "保修政策",
-      "file": "中文/硬件/07 附录/03 保修政策.md",
-      "draft": false
-    },
-    {
       "id": "n0023",
       "pairId": "pair-be766ca52ee5004466b3090f0f5361b9",
       "parentId": null,
@@ -297,6 +217,16 @@
       "draft": false
     },
     {
+      "id": "local-1792052327776706900",
+      "pairId": "pair-19084129afca4c08a17bb2a16fbced79",
+      "parentId": "n0027",
+      "level": 3,
+      "order": 4,
+      "title": "电气隔离",
+      "file": "中文/硬件/02 安全/04 通用安全要求/05 电气隔离.md",
+      "draft": false
+    },
+    {
       "id": "n0032",
       "pairId": "pair-0f694ab7129e3caea97baafd2a4e7e2f",
       "parentId": "n0023",
@@ -314,6 +244,46 @@
       "order": 5,
       "title": "激光要求",
       "file": "中文/硬件/共用章节/02 安全/06 激光要求.md",
+      "draft": false
+    },
+    {
+      "id": "new-c7ad9cd3bf364fc4bed01bdb128770f9",
+      "pairId": "pair-e71e7682a591a05b34810da88b8f74e0",
+      "parentId": "n0023",
+      "level": 2,
+      "order": 6,
+      "title": "探针安全探测区域",
+      "file": "中文/硬件/02 安全/06 探针安全探测区域/06 探针安全探测区域.md",
+      "draft": false
+    },
+    {
+      "id": "auto-4314a1c11e6143ec85d3e5b597e98ba0",
+      "pairId": "pair-0420c9a0ab62485fce13636e4c2a9037",
+      "parentId": "new-c7ad9cd3bf364fc4bed01bdb128770f9",
+      "level": 3,
+      "order": 0,
+      "title": "刀库右置",
+      "file": "中文/硬件/02 安全/06 探针安全探测区域/01 刀库右置.md",
+      "draft": false
+    },
+    {
+      "id": "new-abb7d8c689734233be351809ac09178a",
+      "pairId": "pair-820abc10b4ebebea702935ee2bf8e7c9",
+      "parentId": "new-c7ad9cd3bf364fc4bed01bdb128770f9",
+      "level": 3,
+      "order": 1,
+      "title": "刀库后置",
+      "file": "中文/硬件/02 安全/06 探针安全探测区域/02 刀库后置.md",
+      "draft": false
+    },
+    {
+      "id": "new-a5e967e63e99438b9b57a3129a5ec73d",
+      "pairId": "pair-58cb81697bcf4464991bb627caf9d1cc",
+      "parentId": "new-c7ad9cd3bf364fc4bed01bdb128770f9",
+      "level": 3,
+      "order": 2,
+      "title": "配置浅口虎钳",
+      "file": "中文/硬件/02 安全/06 探针安全探测区域/03 配置浅口虎钳.md",
       "draft": false
     },
     {
@@ -344,6 +314,26 @@
       "order": 9,
       "title": "符合性声明",
       "file": "中文/硬件/02 安全/09 符合性声明.md",
+      "draft": false
+    },
+    {
+      "id": "local-1792145444519962700",
+      "pairId": "pair-ba316b6e5ee34eedb689166424ce02bb",
+      "parentId": "n0036",
+      "level": 3,
+      "order": 0,
+      "title": "FCC 合规声明",
+      "file": "中文/硬件/02 安全/01 FCC 合规声明.md",
+      "draft": false
+    },
+    {
+      "id": "local-1792394266743157000",
+      "pairId": "pair-fd6f6c93a816433f85b37b239858d6a6",
+      "parentId": "n0036",
+      "level": 3,
+      "order": 1,
+      "title": "ISED 合规声明",
+      "file": "中文/硬件/02 安全/02 ISED 合规声明.md",
       "draft": false
     },
     {
@@ -437,13 +427,13 @@
       "draft": false
     },
     {
-      "id": "n0046",
-      "pairId": "pair-b06a9c7ebf85068ae91b4b17c0a0b64a",
+      "id": "new-3c643016793249c28153eb85b77a8453",
+      "pairId": "pair-a800172aeba84a1d945c9d8f704224b8",
       "parentId": "n0041",
       "level": 3,
-      "order": 3,
-      "title": "清点配件",
-      "file": "中文/硬件/03 运输与部署/02 开箱/04 清点配件.md",
+      "order": 2,
+      "title": "拆除运输防护",
+      "file": "中文/硬件/03 运输与部署/02 开箱/03 拆除运输防护/03 拆除运输防护.md",
       "draft": false
     },
     {
@@ -457,16 +447,6 @@
       "draft": false
     },
     {
-      "id": "n0048",
-      "pairId": "pair-5d5512189f1f4e14f10442883b62115a",
-      "parentId": "n0041",
-      "level": 3,
-      "order": 4,
-      "title": "拆除内部运输固定与防护",
-      "file": "中文/硬件/03 运输与部署/02 开箱/05 拆除内部运输固定与防护/05 拆除内部运输固定与防护.md",
-      "draft": false
-    },
-    {
       "id": "n0049",
       "pairId": "pair-6102b70c8b842f7d4857c4aa5f5d4e3f",
       "parentId": "new-3c643016793249c28153eb85b77a8453",
@@ -477,13 +457,23 @@
       "draft": false
     },
     {
-      "id": "n0050",
-      "pairId": "pair-d33d905793feae7b501c11cb16180463",
-      "parentId": "n0048",
-      "level": 4,
-      "order": 2,
-      "title": "主机运输把手拆除",
-      "file": "中文/硬件/03 运输与部署/02 开箱/05 拆除内部运输固定与防护/03 主机运输把手拆除.md",
+      "id": "n0046",
+      "pairId": "pair-b06a9c7ebf85068ae91b4b17c0a0b64a",
+      "parentId": "n0041",
+      "level": 3,
+      "order": 3,
+      "title": "清点配件",
+      "file": "中文/硬件/03 运输与部署/02 开箱/04 清点配件.md",
+      "draft": false
+    },
+    {
+      "id": "n0048",
+      "pairId": "pair-5d5512189f1f4e14f10442883b62115a",
+      "parentId": "n0041",
+      "level": 3,
+      "order": 4,
+      "title": "拆除内部运输固定与防护",
+      "file": "中文/硬件/03 运输与部署/02 开箱/05 拆除内部运输固定与防护/05 拆除内部运输固定与防护.md",
       "draft": false
     },
     {
@@ -494,6 +484,26 @@
       "order": 0,
       "title": "主轴与工作台固定钣金拆除",
       "file": "中文/硬件/03 运输与部署/02 开箱/05 拆除内部运输固定与防护/01 主轴与工作台固定钣金拆除.md",
+      "draft": false
+    },
+    {
+      "id": "new-6a8451c1b8ba4855bde8024faf879a75",
+      "pairId": "pair-91f6247aba7542f1915d25940116cdf2",
+      "parentId": "n0048",
+      "level": 4,
+      "order": 1,
+      "title": "拆除内部运输防护材料",
+      "file": "中文/硬件/03 运输与部署/02 开箱/05 拆除内部运输固定与防护/02 拆除内部运输防护材料.md",
+      "draft": false
+    },
+    {
+      "id": "n0050",
+      "pairId": "pair-d33d905793feae7b501c11cb16180463",
+      "parentId": "n0048",
+      "level": 4,
+      "order": 2,
+      "title": "主机运输把手拆除",
+      "file": "中文/硬件/03 运输与部署/02 开箱/05 拆除内部运输固定与防护/03 主机运输把手拆除.md",
       "draft": false
     },
     {
@@ -547,6 +557,16 @@
       "draft": false
     },
     {
+      "id": "local-1791769080356690600",
+      "pairId": "pair-76b5611188ff4187b7295f57ba1786c8",
+      "parentId": "n0053",
+      "level": 3,
+      "order": 3,
+      "title": "供电及保护要求",
+      "file": "中文/硬件/03 运输与部署/03 安装要求/04 供电及保护要求.md",
+      "draft": false
+    },
+    {
       "id": "n0057",
       "pairId": "pair-7a10aeaa087647eb75eabc582f4239ba",
       "parentId": null,
@@ -584,6 +604,196 @@
       "order": 1,
       "title": "接口介绍",
       "file": "中文/硬件/04 安装与连接/01 主机结构/02 接口介绍.md",
+      "draft": false
+    },
+    {
+      "id": "n0061",
+      "pairId": "pair-f8b0de7c7f41b538e27962db31d2b9c5",
+      "parentId": "n0057",
+      "level": 2,
+      "order": 1,
+      "title": "配置清单",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/02 配置清单.md",
+      "draft": false
+    },
+    {
+      "id": "n0062",
+      "pairId": "pair-d5a5b19a8f60005fdc12dc8d95733733",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 0,
+      "title": "主机",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/01 主机.md",
+      "draft": false
+    },
+    {
+      "id": "n0063",
+      "pairId": "pair-4574b2e226c3c4bfee15058bc3903474",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 1,
+      "title": "标准配件盒",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/02 标准配件盒.md",
+      "draft": false
+    },
+    {
+      "id": "n0064",
+      "pairId": "pair-fc8582189fe9a0d44c84725173ff769f",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 2,
+      "title": "排渣套件",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/03 排渣套件.md",
+      "draft": false
+    },
+    {
+      "id": "n0065",
+      "pairId": "pair-8d927def472e93b4d0db43b91fb34700",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 3,
+      "title": "维护套件",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/04 维护套件.md",
+      "draft": false
+    },
+    {
+      "id": "n0066",
+      "pairId": "pair-61046546fb3a640521f059fcd241a017",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 4,
+      "title": "基础工具包",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/05 基础工具包.md",
+      "draft": false
+    },
+    {
+      "id": "n0067",
+      "pairId": "pair-dba9869c1714027e9793bc5c06333134",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 5,
+      "title": "公制标准刀具包及配件（选配）",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/06 公制标准刀具包及配件（选配）.md",
+      "draft": false
+    },
+    {
+      "id": "n0068",
+      "pairId": "pair-56a3d5cbd0561e7c3f0c3130b25864c0",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 6,
+      "title": "英制标准刀具包及配件（选配）",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/07 英制标准刀具包及配件（选配）.md",
+      "draft": false
+    },
+    {
+      "id": "n0069",
+      "pairId": "pair-ece11dd92f6cc751bd0bcfb1071c3b66",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 7,
+      "title": "原材料体验包",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/08 原材料体验包.md",
+      "draft": false
+    },
+    {
+      "id": "n0070",
+      "pairId": "pair-eca56283adba6e42d6e90c8724434505",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 8,
+      "title": "入门套件",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/09 入门套件.md",
+      "draft": false
+    },
+    {
+      "id": "n0071",
+      "pairId": "pair-db8b7662461c43324df85ec8c912087f",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 9,
+      "title": "集尘毛刷",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/10 集尘毛刷.md",
+      "draft": false
+    },
+    {
+      "id": "n0072",
+      "pairId": "pair-b28b19f54aee7842897429ac97cd8282",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 10,
+      "title": "第四轴",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/11 第四轴.md",
+      "draft": false
+    },
+    {
+      "id": "n0073",
+      "pairId": "pair-f04fb87c4c29f2f85b04618da5384afc",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 11,
+      "title": "手轮",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/12 手轮.md",
+      "draft": false
+    },
+    {
+      "id": "n0074",
+      "pairId": "pair-46e550adf162fe9a531721fe998e86ea",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 12,
+      "title": "电动虎钳",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/13 电动虎钳.md",
+      "draft": false
+    },
+    {
+      "id": "n0075",
+      "pairId": "pair-7a0c9e22c32dbe1f7942a20b492ed145",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 13,
+      "title": "激光器",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/14 激光器.md",
+      "draft": false
+    },
+    {
+      "id": "n0076",
+      "pairId": "pair-662fe590c72d14b7924404f895b76ee0",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 14,
+      "title": "金属刀具套件",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/15 金属刀具套件.md",
+      "draft": false
+    },
+    {
+      "id": "n0077",
+      "pairId": "pair-f196263e4d192b6c28ff0e86fe308d8b",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 15,
+      "title": "木头刀具套件",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/16 木头刀具套件.md",
+      "draft": false
+    },
+    {
+      "id": "n0078",
+      "pairId": "pair-a58d44939c0c8d826fd5a115de3b68aa",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 16,
+      "title": "塑料刀具套件",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/17 塑料刀具套件.md",
+      "draft": false
+    },
+    {
+      "id": "n0079",
+      "pairId": "pair-32a23dd54ea36c76611bb8858e83666c",
+      "parentId": "n0061",
+      "level": 3,
+      "order": 17,
+      "title": "其他",
+      "file": "中文/硬件/共用章节/04 安装与连接/02 配置清单/18 其他.md",
       "draft": false
     },
     {
@@ -697,6 +907,16 @@
       "draft": false
     },
     {
+      "id": "n0091",
+      "pairId": "pair-ea26a474113c2f7922bd49670a42292c",
+      "parentId": "n0080",
+      "level": 3,
+      "order": 2,
+      "title": "激光器安装（选配）",
+      "file": "中文/硬件/选配件/04 安装与连接/03 安装与连接/03 激光器安装（选配）.md",
+      "draft": false
+    },
+    {
       "id": "n0092",
       "pairId": "pair-764adf757eddd0784e3d9b05f539bd29",
       "parentId": "n0080",
@@ -704,6 +924,16 @@
       "order": 3,
       "title": "吸尘器套件安装",
       "file": "中文/硬件/04 安装与连接/02 安装与连接/03 吸尘器套件安装.md",
+      "draft": false
+    },
+    {
+      "id": "n0093",
+      "pairId": "pair-4fee6f01abe745c56c0901a8c5c22ab7",
+      "parentId": "n0080",
+      "level": 3,
+      "order": 4,
+      "title": "手轮连接（选配）",
+      "file": "中文/硬件/选配件/04 安装与连接/03 安装与连接/05 手轮连接（选配）.md",
       "draft": false
     },
     {
@@ -734,6 +964,26 @@
       "order": 1,
       "title": "前排屑螺杆安装",
       "file": "中文/硬件/04 安装与连接/02 安装与连接/04 排屑螺杆安装/02 前排屑螺杆安装.md",
+      "draft": false
+    },
+    {
+      "id": "new-1a0fe096563d42e6b8a4ad8294983c6b",
+      "pairId": "pair-e5664f26de5b4119904e75a0dd015797",
+      "parentId": "n0094",
+      "level": 4,
+      "order": 2,
+      "title": "排渣管道安装",
+      "file": "中文/硬件/04 安装与连接/02 安装与连接/04 排屑螺杆安装/03 排渣管道安装.md",
+      "draft": false
+    },
+    {
+      "id": "local-1791617237378404200",
+      "pairId": "pair-b0a52ca1712d46fc9224022c7e8e5757",
+      "parentId": "n0080",
+      "level": 3,
+      "order": 6,
+      "title": "首次通电前检查",
+      "file": "中文/硬件/04 安装与连接/02 安装与连接/05 首次通电前检查.md",
       "draft": false
     },
     {
@@ -804,6 +1054,36 @@
       "order": 0,
       "title": "安装前准备",
       "file": "中文/硬件/05 设备操作/01 刀库/02 刀库位置调整/01 安装前准备.md",
+      "draft": false
+    },
+    {
+      "id": "auto-5acad8ba3fa847f1bd4a7ec7c4035318",
+      "pairId": "pair-d7d738f45c6c8bed2b69c35b20657f93",
+      "parentId": "n0202",
+      "level": 4,
+      "order": 1,
+      "title": "拆卸原刀库",
+      "file": "中文/硬件/05 设备操作/01 刀库/02 刀库位置调整/02 拆卸原刀库.md",
+      "draft": false
+    },
+    {
+      "id": "auto-7b3ff66ca56249179bbe1fb3d1b6bf12",
+      "pairId": "pair-3591566ed1a86d62686b262519580680",
+      "parentId": "n0202",
+      "level": 4,
+      "order": 2,
+      "title": "右侧切换至右后侧安装",
+      "file": "中文/硬件/05 设备操作/01 刀库/02 刀库位置调整/03 右侧切换至右后侧安装.md",
+      "draft": false
+    },
+    {
+      "id": "auto-b209966544364662b1e9a5c0ae69f9f1",
+      "pairId": "pair-dbd64b2293f6253dab801c870898c7ae",
+      "parentId": "n0202",
+      "level": 4,
+      "order": 3,
+      "title": "右后侧切换至右侧安装",
+      "file": "中文/硬件/05 设备操作/01 刀库/02 刀库位置调整/04 右后侧切换至右侧安装.md",
       "draft": false
     },
     {
@@ -917,6 +1197,246 @@
       "draft": false
     },
     {
+      "id": "n0215",
+      "pairId": "pair-2ff6997fb956eedb87e91a8e82b3c724",
+      "parentId": "n0197",
+      "level": 2,
+      "order": 3,
+      "title": "第四轴（选配）",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/04 第四轴（选配）.md",
+      "draft": false
+    },
+    {
+      "id": "n0216",
+      "pairId": "pair-f50d210dc146bf5ebd43cd7e2f3c2857",
+      "parentId": "n0215",
+      "level": 3,
+      "order": 0,
+      "title": "第四轴安装",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/01 第四轴安装/01 第四轴安装.md",
+      "draft": false
+    },
+    {
+      "id": "n0217",
+      "pairId": "pair-a020f2dd4a5f28e65534cbcf84b61c24",
+      "parentId": "n0216",
+      "level": 4,
+      "order": 0,
+      "title": "安装前准备",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/01 第四轴安装/01 安装前准备.md",
+      "draft": false
+    },
+    {
+      "id": "n0218",
+      "pairId": "pair-705415658af8785a4b02200db174dcd5",
+      "parentId": "n0216",
+      "level": 4,
+      "order": 1,
+      "title": "安装步骤",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/01 第四轴安装/02 安装步骤.md",
+      "draft": false
+    },
+    {
+      "id": "n0219",
+      "pairId": "pair-d508723e574c378e86921d6ef6411f25",
+      "parentId": "n0216",
+      "level": 4,
+      "order": 2,
+      "title": "安装后调试",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/01 第四轴安装/03 安装后调试.md",
+      "draft": false
+    },
+    {
+      "id": "n0220",
+      "pairId": "pair-4fff18aae92413808518578e1e104858",
+      "parentId": "n0215",
+      "level": 3,
+      "order": 1,
+      "title": "工件装夹",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/02 工件装夹.md",
+      "draft": false
+    },
+    {
+      "id": "new-6eabae9db44046f0958c10964a834c34",
+      "pairId": "pair-4461b6e3cd017c80c65f89da4126dcb1",
+      "parentId": "n0215",
+      "level": 3,
+      "order": 2,
+      "title": "卡盘正反爪更换",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/03 卡盘正反爪更换.md",
+      "draft": false
+    },
+    {
+      "id": "n0221",
+      "pairId": "pair-dedbab436936932dcc024e4c3437f6f3",
+      "parentId": "n0215",
+      "level": 3,
+      "order": 3,
+      "title": "PC 端操作",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/04 PC 端操作/04 PC 端操作.md",
+      "draft": false
+    },
+    {
+      "id": "n0222",
+      "pairId": "pair-91de95dfb93ae665fa2f9a93f89e1005",
+      "parentId": "n0221",
+      "level": 4,
+      "order": 0,
+      "title": "毛坯尺寸",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/04 PC 端操作/01 毛坯尺寸.md",
+      "draft": false
+    },
+    {
+      "id": "n0223",
+      "pairId": "pair-2950ba162d7cb5542b210a9c5c5866e4",
+      "parentId": "n0221",
+      "level": 4,
+      "order": 1,
+      "title": "毛坯与模型对齐方式",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/04 PC 端操作/02 毛坯与模型对齐方式.md",
+      "draft": false
+    },
+    {
+      "id": "n0224",
+      "pairId": "pair-77dbfce3bc0b373d7afd3aa354ee7a5a",
+      "parentId": "n0221",
+      "level": 4,
+      "order": 2,
+      "title": "刀具参数",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/04 PC 端操作/03 刀具参数.md",
+      "draft": false
+    },
+    {
+      "id": "n0225",
+      "pairId": "pair-f72f00411413e517e275422c89fe89aa",
+      "parentId": "n0221",
+      "level": 4,
+      "order": 3,
+      "title": "NestPad 操作",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/04 PC 端操作/04 NestPad 操作.md",
+      "draft": false
+    },
+    {
+      "id": "n0226",
+      "pairId": "pair-e3d1049036f63283e235fcd8d9d9bf14",
+      "parentId": "n0215",
+      "level": 3,
+      "order": 4,
+      "title": "保养维护",
+      "file": "中文/硬件/选配件/08 设备操作/04 第四轴（选配）/05 保养维护.md",
+      "draft": false
+    },
+    {
+      "id": "n0227",
+      "pairId": "pair-be3577e219ba7faf7b050143a5ed97be",
+      "parentId": "n0197",
+      "level": 2,
+      "order": 4,
+      "title": "虎钳（选配）",
+      "file": "中文/硬件/选配件/08 设备操作/05 虎钳（选配）/05 虎钳（选配）.md",
+      "draft": false
+    },
+    {
+      "id": "n0228",
+      "pairId": "pair-e5f5bf8b5ca58774bfc2df1a358a9bef",
+      "parentId": "n0227",
+      "level": 3,
+      "order": 0,
+      "title": "虎钳安装",
+      "file": "中文/硬件/选配件/08 设备操作/05 虎钳（选配）/01 虎钳安装/01 虎钳安装.md",
+      "draft": false
+    },
+    {
+      "id": "n0229",
+      "pairId": "pair-dc3b9d5cb722d765f7bece1d5484f46a",
+      "parentId": "n0228",
+      "level": 4,
+      "order": 0,
+      "title": "安装前准备",
+      "file": "中文/硬件/选配件/08 设备操作/05 虎钳（选配）/01 虎钳安装/01 安装前准备.md",
+      "draft": false
+    },
+    {
+      "id": "n0230",
+      "pairId": "pair-b33cc2a7a37631e9415893f84c101a75",
+      "parentId": "n0228",
+      "level": 4,
+      "order": 1,
+      "title": "安装步骤",
+      "file": "中文/硬件/选配件/08 设备操作/05 虎钳（选配）/01 虎钳安装/02 安装步骤.md",
+      "draft": false
+    },
+    {
+      "id": "n0231",
+      "pairId": "pair-e9c035c63a872d61f98a1908a6813413",
+      "parentId": "n0228",
+      "level": 4,
+      "order": 2,
+      "title": "调试",
+      "file": "中文/硬件/选配件/08 设备操作/05 虎钳（选配）/01 虎钳安装/03 调试.md",
+      "draft": false
+    },
+    {
+      "id": "n0232",
+      "pairId": "pair-7fc7a4bababa97aa02a18dcaefd42779",
+      "parentId": "n0227",
+      "level": 3,
+      "order": 1,
+      "title": "保养维护",
+      "file": "中文/硬件/选配件/08 设备操作/05 虎钳（选配）/02 保养维护.md",
+      "draft": false
+    },
+    {
+      "id": "n0233",
+      "pairId": "pair-11d7fe0635bdfc2fe5259a387a7e6775",
+      "parentId": "n0227",
+      "level": 3,
+      "order": 2,
+      "title": "工件装夹",
+      "file": "中文/硬件/选配件/08 设备操作/05 虎钳（选配）/03 工件装夹.md",
+      "draft": false
+    },
+    {
+      "id": "n0234",
+      "pairId": "pair-0d0c843ef25a33e582e95b02263e31ed",
+      "parentId": "n0227",
+      "level": 3,
+      "order": 3,
+      "title": "PC 端操作",
+      "file": "中文/硬件/选配件/08 设备操作/05 虎钳（选配）/04 PC 端操作/04 PC 端操作.md",
+      "draft": false
+    },
+    {
+      "id": "n0235",
+      "pairId": "pair-a4399c256326b401567c2584aaf64e31",
+      "parentId": "n0234",
+      "level": 4,
+      "order": 0,
+      "title": "虎钳控制",
+      "file": "中文/硬件/选配件/08 设备操作/05 虎钳（选配）/04 PC 端操作/01 虎钳控制.md",
+      "draft": false
+    },
+    {
+      "id": "n0236",
+      "pairId": "pair-88e73330b1b21d2cdeffd8127191d1e4",
+      "parentId": "n0234",
+      "level": 4,
+      "order": 1,
+      "title": "浮雕圆柱工件夹持",
+      "file": "中文/硬件/选配件/08 设备操作/05 虎钳（选配）/04 PC 端操作/02 浮雕圆柱工件夹持.md",
+      "draft": false
+    },
+    {
+      "id": "n0237",
+      "pairId": "pair-f7121fceb43edb54b45af7b3bc809c40",
+      "parentId": "n0227",
+      "level": 3,
+      "order": 4,
+      "title": "NestPad 端操作",
+      "file": "中文/硬件/选配件/08 设备操作/05 虎钳（选配）/05 NestPad 端操作.md",
+      "draft": false
+    },
+    {
       "id": "n0238",
       "pairId": "pair-df024d43b4c955781a37bc2187e2ce59",
       "parentId": null,
@@ -977,155 +1497,116 @@
       "draft": false
     },
     {
-      "id": "new-c7ad9cd3bf364fc4bed01bdb128770f9",
-      "pairId": "pair-e71e7682a591a05b34810da88b8f74e0",
-      "parentId": "n0023",
+      "id": "n0244",
+      "pairId": "pair-400c029cff9a02b1a8bc10d665fbc591",
+      "parentId": "n0242",
+      "level": 3,
+      "order": 1,
+      "title": "第四轴加工尺寸",
+      "file": "中文/硬件/共用章节/09 技术参数/04 加工尺寸/02 第四轴加工尺寸.md",
+      "draft": false
+    },
+    {
+      "id": "n0245",
+      "pairId": "pair-f281d0d90f5afc5c96834483f3584fad",
+      "parentId": "n0242",
+      "level": 3,
+      "order": 2,
+      "title": "第四轴最大可加工直径",
+      "file": "中文/硬件/共用章节/09 技术参数/04 加工尺寸/03 第四轴最大可加工直径.md",
+      "draft": false
+    },
+    {
+      "id": "n0015",
+      "pairId": "pair-8e507e5d65c580d1f07e8b1fe71b5046",
+      "parentId": null,
+      "level": 1,
+      "order": 7,
+      "title": "附录",
+      "file": "中文/硬件/07 附录/07 附录.md",
+      "draft": false
+    },
+    {
+      "id": "n0016",
+      "pairId": "pair-3f8d602d48ae25cf9b7c4ef9bee4997c",
+      "parentId": "n0015",
       "level": 2,
-      "order": 6,
-      "title": "探针安全探测区域",
-      "file": "中文/硬件/02 安全/06 探针安全探测区域/06 探针安全探测区域.md",
+      "order": 0,
+      "title": "术语表",
+      "file": "中文/硬件/07 附录/01 术语表.md",
       "draft": false
     },
     {
-      "id": "auto-4314a1c11e6143ec85d3e5b597e98ba0",
-      "pairId": "pair-0420c9a0ab62485fce13636e4c2a9037",
-      "parentId": "new-c7ad9cd3bf364fc4bed01bdb128770f9",
+      "id": "n0017",
+      "pairId": "pair-1d79a946bb7e7e20be3cfe15249f4538",
+      "parentId": "n0015",
+      "level": 2,
+      "order": 1,
+      "title": "资源与支持",
+      "file": "中文/硬件/07 附录/02 资源与支持/02 资源与支持.md",
+      "draft": false
+    },
+    {
+      "id": "n0018",
+      "pairId": "pair-5648ac671dff2071bb4586bcefdc30cd",
+      "parentId": "n0017",
       "level": 3,
       "order": 0,
-      "title": "刀库右置",
-      "file": "中文/硬件/02 安全/06 探针安全探测区域/01 刀库右置.md",
+      "title": "社区与学院访问",
+      "file": "中文/硬件/07 附录/02 资源与支持/01 社区与学院访问.md",
       "draft": false
     },
     {
-      "id": "new-abb7d8c689734233be351809ac09178a",
-      "pairId": "pair-820abc10b4ebebea702935ee2bf8e7c9",
-      "parentId": "new-c7ad9cd3bf364fc4bed01bdb128770f9",
+      "id": "n0019",
+      "pairId": "pair-ab6543e1536d7436769806d65149447b",
+      "parentId": "n0017",
       "level": 3,
       "order": 1,
-      "title": "刀库后置",
-      "file": "中文/硬件/02 安全/06 探针安全探测区域/02 刀库后置.md",
+      "title": "PC 端访问",
+      "file": "中文/硬件/07 附录/02 资源与支持/02 PC 端访问/02 PC 端访问.md",
       "draft": false
     },
     {
-      "id": "new-a5e967e63e99438b9b57a3129a5ec73d",
-      "pairId": "pair-58cb81697bcf4464991bb627caf9d1cc",
-      "parentId": "new-c7ad9cd3bf364fc4bed01bdb128770f9",
-      "level": 3,
-      "order": 2,
-      "title": "配置浅口虎钳",
-      "file": "中文/硬件/02 安全/06 探针安全探测区域/03 配置浅口虎钳.md",
-      "draft": false
-    },
-    {
-      "id": "new-1a0fe096563d42e6b8a4ad8294983c6b",
-      "pairId": "pair-e5664f26de5b4119904e75a0dd015797",
-      "parentId": "n0094",
+      "id": "n0020",
+      "pairId": "pair-0547b749f05c0a86d84d62524d70ec6e",
+      "parentId": "n0019",
       "level": 4,
-      "order": 2,
-      "title": "排渣管道安装",
-      "file": "中文/硬件/04 安装与连接/02 安装与连接/04 排屑螺杆安装/03 排渣管道安装.md",
-      "draft": false
-    },
-    {
-      "id": "new-6a8451c1b8ba4855bde8024faf879a75",
-      "pairId": "pair-91f6247aba7542f1915d25940116cdf2",
-      "parentId": "n0048",
-      "level": 4,
-      "order": 1,
-      "title": "拆除内部运输防护材料",
-      "file": "中文/硬件/03 运输与部署/02 开箱/05 拆除内部运输固定与防护/02 拆除内部运输防护材料.md",
-      "draft": false
-    },
-    {
-      "id": "new-3c643016793249c28153eb85b77a8453",
-      "pairId": "pair-a800172aeba84a1d945c9d8f704224b8",
-      "parentId": "n0041",
-      "level": 3,
-      "order": 2,
-      "title": "拆除运输防护",
-      "file": "中文/硬件/03 运输与部署/02 开箱/03 拆除运输防护/03 拆除运输防护.md",
-      "draft": false
-    },
-    {
-      "id": "auto-5acad8ba3fa847f1bd4a7ec7c4035318",
-      "pairId": "pair-d7d738f45c6c8bed2b69c35b20657f93",
-      "parentId": "n0202",
-      "level": 4,
-      "order": 1,
-      "title": "拆卸原刀库",
-      "file": "中文/硬件/05 设备操作/01 刀库/02 刀库位置调整/02 拆卸原刀库.md",
-      "draft": false
-    },
-    {
-      "id": "auto-7b3ff66ca56249179bbe1fb3d1b6bf12",
-      "pairId": "pair-3591566ed1a86d62686b262519580680",
-      "parentId": "n0202",
-      "level": 4,
-      "order": 2,
-      "title": "右侧切换至右后侧安装",
-      "file": "中文/硬件/05 设备操作/01 刀库/02 刀库位置调整/03 右侧切换至右后侧安装.md",
-      "draft": false
-    },
-    {
-      "id": "auto-b209966544364662b1e9a5c0ae69f9f1",
-      "pairId": "pair-dbd64b2293f6253dab801c870898c7ae",
-      "parentId": "n0202",
-      "level": 4,
-      "order": 3,
-      "title": "右后侧切换至右侧安装",
-      "file": "中文/硬件/05 设备操作/01 刀库/02 刀库位置调整/04 右后侧切换至右侧安装.md",
-      "draft": false
-    },
-    {
-      "id": "local-1791617237378404200",
-      "pairId": "pair-b0a52ca1712d46fc9224022c7e8e5757",
-      "parentId": "n0080",
-      "level": 3,
-      "order": 6,
-      "title": "首次通电前检查",
-      "file": "中文/硬件/04 安装与连接/02 安装与连接/05 首次通电前检查.md",
-      "draft": false
-    },
-    {
-      "id": "local-1791769080356690600",
-      "pairId": "pair-76b5611188ff4187b7295f57ba1786c8",
-      "parentId": "n0053",
-      "level": 3,
-      "order": 3,
-      "title": "供电及保护要求",
-      "file": "中文/硬件/03 运输与部署/03 安装要求/04 供电及保护要求.md",
-      "draft": false
-    },
-    {
-      "id": "local-1792052327776706900",
-      "pairId": "pair-19084129afca4c08a17bb2a16fbced79",
-      "parentId": "n0027",
-      "level": 3,
-      "order": 4,
-      "title": "电气隔离",
-      "file": "中文/硬件/02 安全/04 通用安全要求/05 电气隔离.md",
-      "draft": false
-    },
-    {
-      "id": "local-1792145444519962700",
-      "pairId": "pair-ba316b6e5ee34eedb689166424ce02bb",
-      "parentId": "n0036",
-      "level": 3,
       "order": 0,
-      "title": "FCC 合规声明",
-      "file": "中文/硬件/02 安全/01 FCC 合规声明.md",
+      "title": "用户社区",
+      "file": "中文/硬件/07 附录/02 资源与支持/02 PC 端访问/01 用户社区.md",
       "draft": false
     },
     {
-      "id": "local-1792394266743157000",
-      "pairId": "pair-fd6f6c93a816433f85b37b239858d6a6",
-      "parentId": "n0036",
-      "level": 3,
+      "id": "n0021",
+      "pairId": "pair-540664f288290e2ce68cd6d0d9b70ca4",
+      "parentId": "n0019",
+      "level": 4,
       "order": 1,
-      "title": "ISED 合规声明",
-      "file": "中文/硬件/02 安全/02 ISED 合规声明.md",
+      "title": "在线学院",
+      "file": "中文/硬件/07 附录/02 资源与支持/02 PC 端访问/02 在线学院.md",
+      "draft": false
+    },
+    {
+      "id": "auto-177b7da6d8c75924ad669512a70691c0",
+      "title": "技术支持",
+      "parentId": "n0019",
+      "level": 4,
+      "order": 2,
+      "file": "中文/硬件/07 附录/02 资源与支持/02 PC 端访问/03 技术支持.md",
+      "draft": false
+    },
+    {
+      "id": "n0022",
+      "pairId": "pair-b61a043e2645fc23978666e39b2269d7",
+      "parentId": "n0015",
+      "level": 2,
+      "order": 2,
+      "title": "保修政策",
+      "file": "中文/硬件/07 附录/03 保修政策.md",
       "draft": false
     }
   ],
-  "explicitBilingualPairs": true
+  "explicitBilingualPairs": true,
+  "githubExcludedFiles": [],
+  "contentsSource": "中文/完整目录.md"
 }
