@@ -66,5 +66,9 @@
       "level": 1,
       "order": 5
     }
-  ]
+  ],
+  "githubExcludedFiles": [
+    "中文/快速操作指南/01 黄铜纪念币教程.md"
+  ],
+  "contentsSource": "中文/完整目录.md"
 }
