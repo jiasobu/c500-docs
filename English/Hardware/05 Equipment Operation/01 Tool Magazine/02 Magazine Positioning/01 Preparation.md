@@ -1,8 +1,9 @@
 #### Preparation
 
-Prepare a 3mm hex key for the operation.  
+- Prepare a 3mm hex key for the operation.  
 
-Move the spindle to the leftmost limit and highest point, and position the table toward the operator side; power off and lock out the machine to ensure operational safety.
+- Move the spindle to the leftmost limit and highest point, and position the table toward the operator side.
+- Power off the machine, disconnect and isolate the main power supply before installation.
 
 > [!caution] Caution
 >
