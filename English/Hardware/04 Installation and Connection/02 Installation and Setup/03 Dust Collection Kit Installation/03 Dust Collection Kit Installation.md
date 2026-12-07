@@ -4,31 +4,62 @@ The dust collection kit is used to collect chips and dust generated during machi
 
 **Installation Preparation**
 
-Before installation, confirm that all dust collection kit components are included: dust collector unit, dust hose, dust port connector, and mounting clips.
+Before installation, make sure the following components and equipment are available: brush holder, thumb nut, magnetic brush assembly, spindle dust extraction adapter, dust extraction hose, L-shaped adapter, universal hose adapter, and external dust extractor.
 
-**Installation Steps**
+**Dust Shoe Installation**
 
-1. Align the slot on the dust port with the mounting slot on the spindle and insert the dust port. A noticeable locking sensation during insertion indicates that it is properly installed.
+1. Insert the brush holder into the slot at the rear left of the worktable.
+2. Secure the brush holder with the thumb nut.
 
-![](../../../../../assets/Installation_Steps_01-d6a070150235.jpg)<!-- publication-image: {width=12cm} -->
-
-2.  Install the brush bracket at the upper-left corner of the worktable, then tighten the thumb screw.
+<p align="center"><img src="https://docs.worksbase.com/c500-manual/brush-holder-steps-01-02-v2-6399395c3d.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
 
 > [!caution] Caution
 >
 > With the dust collection brush installed, only workpieces with a maximum surface height difference of 20 mm or less can be machined. If the height difference exceeds this range, remove the dust collection brush before machining.
 
-3. Insert the L-shaped adapter into the round opening at the upper-right side of the machine enclosure, then secure it with the locking nut.
+3. Attach the magnetic brush assembly to the brush holder.
 
-![](../../../../../assets/Installation_Steps_03-614c58d6be18.jpg)<!-- publication-image: {width=12cm} -->
+<p align="center"><img src="https://docs.worksbase.com/c500-manual/magnetic-brush-step-03-v2-b59b19d6d2.png" alt="" width="400" style="max-width:100%; height:auto;"></p>
 
-4. Connect the threaded end of the dust hose to the L-shaped adapter and tighten it securely. 
+4. Rotate the push-pin cover under the spindle to open it.
 
-![](../../../../../assets/Installation_Steps_04-82c6d2f44526.jpg)<!-- publication-image: {width=12cm} -->
+<p align="center">
+       <img src="https://docs.worksbase.com/c500-manual/dustcollectionkitinstallation_2.png" alt="" width="480" style="max-width:100%; height:auto; margin:0 60px;"></p>
 
-5. Insert the other end of the dust hose into the rear connector of the dust collection brush to complete the installation.
+5. Slide the spindle dust-extraction adapter into the slot on the spindle. A noticeable stop during insertion indicates that it is fully installed.
 
-![](../../../../../assets/Installation_Steps_05-668bc3c414ca.jpg)<!-- publication-image: {width=12cm} -->
+<p align="center"><img src="https://docs.worksbase.com/c500-manual/spindle-adapter-step-04-v2-25c1659b41.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
+
+**Dust Extraction Hose Connection**
+
+1. Remove the dust port cover from the top of the enclosure.
+
+<p align="center"><img src="https://docs.worksbase.com/c500-manual/hose-connection-step-01-v2-9543129992.png" alt="" width="400" style="max-width:100%; height:auto;"></p>
+
+2. Install the L-shaped adapter and secure it from inside the enclosure with the thumb nut. From inside the enclosure, connect the threaded end of the dust extraction hose to the L-shaped adapter and tighten it.
+
+<p align="center">
+    <img src="https://docs.worksbase.com/c500-manual/dustcollectionkitinstallation_3.png" alt="" width="400" style="max-width:100%; height:auto; margin:0 60px;"></p>
+
+
+3. Connect the dust extraction hose to the inner end of the L-shaped adapter.
+
+<p align="center">
+       <img src="https://docs.worksbase.com/c500-manual/dustcollectionkitinstallation_4.png" alt="" width="320" style="max-width:100%; height:auto; margin:0 60px;"></p>
+
+4. Connect the other end of the hose to the spindle dust extraction adapter.
+
+<p align="center">
+    <img src="https://docs.worksbase.com/c500-manual/dustcollectionkitinstallation_5.png" alt="" width="320" style="max-width:100%; height:auto; margin:0 60px;"></p>
+
+
+5. Attach the universal hose adapter to the L-shaped adapter, then connect it to an external dust extractor.
+
+<p align="center">
+    <img src="https://docs.worksbase.com/c500-manual/dustcollectionkitinstallation_6.png" alt="" width="360" style="max-width:100%; height:auto; margin:0 60px;"></p>
+
+
+6. After installation, make sure all connections are secure and that the dust extraction hose is not bent or pinched.
 
 **Usage and Cleaning**
 
