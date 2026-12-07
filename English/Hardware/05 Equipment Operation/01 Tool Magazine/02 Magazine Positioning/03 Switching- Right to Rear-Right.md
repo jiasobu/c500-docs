@@ -30,4 +30,4 @@
    </div>
 
 
-<p align="center" class="c500-figure-block" style="display:block!important;width:100%;text-align:center!important;padding:0!important;margin:1em 0 .35em!important;"><img src="https://docs.worksbase.com/nestpad/%E4%B8%AD%E6%96%87/%E6%A0%A1%E5%87%86%E5%B7%A5%E5%85%B7-%E5%88%80%E5%BA%93%E6%A0%A1%E5%87%86-zh.png" alt="" width="400"  class="c500-figure-image" style="max-width:100%; height:auto;display:inline-block!important;max-width:100%!important;vertical-align:middle;object-fit:contain;width:400px!important;height:auto!important;"></p>
+<p align="center" class="c500-figure-block" style="display:block!important;width:100%;text-align:center!important;padding:0!important;margin:1em 0 .35em!important;"><img src="https://docs.worksbase.com/nestpad/%E8%8B%B1%E6%96%87/%E6%A0%A1%E5%87%86%E5%B7%A5%E5%85%B7-%E5%88%80%E5%BA%93%E6%A0%A1%E5%87%86-en.png" alt="" width="400"  class="c500-figure-image" style="max-width:100%; height:auto;display:inline-block!important;max-width:100%!important;vertical-align:middle;object-fit:contain;width:400px!important;height:auto!important;"></p>
