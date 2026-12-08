@@ -18,10 +18,7 @@ Users can use **My Collections** on the touchscreen to find saved projects and s
 
 3. Secure the material following the guide on the screen; click Clamping Method for more details.
 
-<p align="center">
-  <img src="https://docs.worksbase.com/nestpad/英文/community-access3-1.png" alt="" width="235" style="max-width:100%; height:auto; margin-right:10px;">
-  <img src="https://docs.worksbase.com/nestpad/英文/community-access3-2.png" alt="" width="235" style="max-width:100%; height:auto;">
-</p>
+![](https://docs.worksbase.com/nestpad/英文/community-access3-1.png)<!-- publication-image: {width=6cm} --> ![](https://docs.worksbase.com/nestpad/英文/community-access3-2.png)<!-- publication-image: {width=6cm} -->
 
 
 4. Check the file preview to make sure everything is correct, then click **Download** to save the G-code to the machine.
