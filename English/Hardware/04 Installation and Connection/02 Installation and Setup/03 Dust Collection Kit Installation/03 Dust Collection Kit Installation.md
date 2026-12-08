@@ -6,6 +6,16 @@ The dust collection kit is used to collect chips and dust generated during machi
 
 Before installation, make sure the following components and equipment are available: brush holder, thumb nut, magnetic brush assembly, spindle dust extraction adapter, dust extraction hose, L-shaped adapter, universal hose adapter, and external dust extractor.
 
+<div class="c500-callout c500-callout-caution" style="position:relative;border:1px solid #ed8b00;border-left:6px solid #ed8b00;border-radius:3px;margin:25px 0 16px;padding:1px 18px 12px;background:#fff;">
+<div style="position:absolute;top:-14px;left:10px;background:#fff;border:1px solid #ed8b00;border-radius:2px;padding:2px 10px;color:#ed8b00;font-weight:700;line-height:22px;">⚠ Caution</div>
+<div style="padding-top:0px;line-height:1.75;color:#333;"><br>- An external dust extractor is required. The included universal-size adapter fits four common dust extractor hose sizes. Without the universal hose adapter, it is compatible with vacuum hoses with an outer diameter of 35 mm (1-3/8 in) or an inner diameter of 38.1 mm (1-1/2 in). <br>- Use the dust shoe on its own. Do not use it with other accessories, such as the Electric Vise, 4th-Axis Module.</div>
+</div>
+
+<div class="c500-callout c500-callout-note" style="position:relative;border:1px solid #2e9d62;border-left:6px solid #2e9d62;border-radius:3px;margin:25px 0 16px;padding:1px 18px 12px;background:#fff;">
+<div style="position:absolute;top:-14px;left:10px;background:#fff;border:1px solid #2e9d62;border-radius:2px;padding:2px 10px;color:#2e9d62;font-weight:700;line-height:22px;">ⓘ Note</div>
+<div style="padding-top:0px;line-height:1.75;color:#333;"><br>- To ensure effective dust collection, we recommend using a vacuum with a static pressure of 18 kPa and an airflow of 90 CFM.</div>
+</div>
+
 **Dust Shoe Installation**
 
 1. Insert the brush holder into the slot at the rear left of the worktable.
