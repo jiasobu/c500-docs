@@ -16,4 +16,4 @@ After removing the external packaging, remove the four fixing brackets between t
        <img src="https://docs.worksbase.com/c500-manual/unpacking6.png" alt="" width="400px" style="max-width:100%; height:auto;">
    </p>
 
-4. With the main unit transport handles, spindle and worktable fixing bracket, and internal transport protective materials left in place, follow the [Handling Safety Requirements](https://docs.worksbase.com/en/transport-deployment#handling-safety-requirements) to move the machine to its final operating location and place it securely on the worktable.
+4. With the main unit transport handles, spindle and worktable fixing bracket, and internal transport protective materials left in place, follow the Handling Safety Requirements to move the machine to its final operating location and place it securely on the worktable.
