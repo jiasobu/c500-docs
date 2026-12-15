@@ -3,7 +3,7 @@
 系统支持导入 `.G-code`、`.NC` 格式文件，导入完成后可在设备状态页面点击右侧的 **文件** 查看详细信息。
 
 **导入方式**：
-- 按钮导入：在设备状态页面点击 **+ G-code**。
+- 按钮导入：在设备状态页面点击 **+ 导入G-code**。
 - 拖拽导入： 支持将文件直接拖入软件界面进行导入，可单个或批量导入，最多导入 6 个文件。
 - 快捷键导入：可通过快捷键 Windows：Ctrl+I、Mac：Command + I 进行导入。
 - 打开项目导入：点击 **菜单 > 打开项目**，导入加工程序。
@@ -30,7 +30,7 @@
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">2</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">导入</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">导入文件，最多可导入 6 个文件。</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">导入文件，最多可导入 6 个文件。<br>支持将准备页中创建的正反面 G-code 同时导入设备页，并支持选择加工面进行加工。<br>不支持导入单个超过 500 MB 的文件。</td>
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">3</td>
@@ -50,7 +50,7 @@
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">6</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">功能操作</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;"><ol><li>设置工件零点：为所选的加工文件设置工件零点，设置完成后文件右上角显示“已分中”。若在加工前，对其他文件设置工件零点，将覆盖前一个已设置文件的零点坐标数据。</li><li>激光描边：默认开启，系统将在设置工件零点后，自动进行激光描边。</li><li>启动加工：点击 <b>启动加工</b>，系统将加工文件发送到设备进行加工。</li></ol></td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;"><ol><li>设置工件原点：为所选的加工文件设置工件原点，设置完成后文件右上角显示“已分中”。若在加工前，对其他文件设置工件原点，将覆盖前一个已设置文件的原点坐标数据。</li><li>加工辅助：支持激光描边、曲面找平辅助功能，帮助在加工前确认加工范围、检测工件表面偏差，优化加工准备。四轴加工模式暂不支持加工辅助功能。<ul><li>激光描边：默认开启，设置工件原点后，系统会自动进行激光描边，也支持在分中完成后，主轴无任务的情况下手动再次执行激光描边。</li><li>曲面找平：自动探测工件表面偏差，补偿装夹及毛坯形变误差，提升加工精度。使用前需先设置工作原点。</li></ul></li><li>启动加工：点击 <b>启动加工</b>，系统将加工文件发送到设备进行加工。</li></ol></td>
 </tr>
 </tbody></table>
 
