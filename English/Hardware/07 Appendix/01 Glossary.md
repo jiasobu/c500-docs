@@ -39,11 +39,10 @@
 | **Collet Nut**     | A threaded nut used to secure the collet into the spindle or tool holder.                 |
 | **Drawbar**        | A mechanism that applies tension to pull and lock a tool holder into the spindle taper.   |
 | **Taper**          | A conical surface on a tool holder or spindle for high-precision centering and alignment of a tool. |
-| **Ballscrew**      | A high-precision mechanical actuator that converts rotary motion to linear motion.        |
+| **Ball Screw**      | A high-precision mechanical actuator that converts rotary motion to linear motion.        |
 | **Linear Guide**   | Precision slide rails that provide smooth, low-friction guidance for movement of machine components. |
 | **Homing Switch**  | A sensor used to define the machine's absolute zero or reference position.                |
-| **Chip Tray**      | A container at the base of the machine for collecting metal chips. May be removable from the machine for clearing collected chips and fluids. |
-| **Coolant System** | Delivers fluid to the cutting zone to reduce heat and facilitate chip removal.            |
+| **Coolant System** | Includes air cooling, MQL, and water cooling. Coolant is delivered to the cutting area to reduce heat and help remove chips.           |
 | **MQL**            | Delivers a precise mist of lubricant to the cutting edge to reduce friction and heat.     |
 
 **3. Tools, Materials and Machining**
@@ -55,9 +54,10 @@
 | **Tool Shank**               | The non-cutting cylindrical part of the tool held by the collet or tool holder.            |
 | **End Mill**                 | A rotating cutting tool used for milling operations.                                       |
 | **Flat End Mill**            | An end mill with a flat cutting end for machining planar surfaces.                         |
-| **Ball Nose End Mill**       | An end mill with a rounded tip for machining 3D surfaces and contours.                     |
+| **Ball-Nose End Mill**       | An end mill with a rounded tip for machining 3D surfaces and contours.                     |
 | **V-Bit / Tapered Bit**      | A tapered cutting tool used for engraving and machining V-shaped features.                 |
 | **Drill Bit**                | A cutting tool used to produce round holes in a workpiece.                                 |
+| **Thread Mill**              | A cutting tool used to machine threads by milling.                                         |
 
 **4. G-code & M-code Reference**
 
@@ -175,8 +175,6 @@ Note: rotational movement referenced looking down axis of spindle from powered s
 | **Vertical Machining**                   | Machining performed primarily along the vertical (Y-axis) direction.                                   |
 | **Adaptive Clearing**                    | A toolpath strategy that maintains a consistent cutting load for efficient material removal.           |
 | **High-Speed Machining (HSM)**           | A machining method using high spindle speeds and feed rates to improve efficiency and surface quality. |
-| **Hard Turning**                         | A turning process used to machine hardened materials.                                                  |
-| **EDM (Electrical Discharge Machining)** | A machining process that removes material using electrical discharges.                                 |
 | **2D Machining**                         | Machining performed in a single plane, typically the XY plane.                                         |
 | **2.5D Machining**                       | Machining with layered depth changes while moving primarily in a plane.                                |
 | **3D Machining**                         | Machining involving simultaneous movement in three axes to create complex surfaces.                    |
