@@ -32,7 +32,7 @@ Import Methods:
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">2</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Import</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Import up to 6 files.</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Import up to 6 files.<br>Supports importing the front- and back-side G-code files created on the Prepage page into the Device page simultaneously, with the option to select which face to machine.<br>Individual files larger than 500 MB are not supported.</td>
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">3</td>
@@ -52,7 +52,7 @@ Import Methods:
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">6</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Function Operations</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;"><ol><li>Set Work Zero: Set the workpiece zero for the selected machining file. Once set, "Centered" will appear in the upper-right corner of the file. If the workpiece zero is set for another file before machining, the zero coordinates previously set for the first file will be overwritten.</li><li>Laser Tracing: Enabled by default. The system will automatically perform laser edge finding after setting the workpiece zero point.</li><li>Start Processing: Click <b>Start Prpcessing</b> to send the machining file to the device and begin machining.</li></ol></td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;"><ol><li>Set Work Orogin: Set the workpiece origin for the selected machining file. Once set, "Centered" will appear in the upper-right corner of the file. If the workpiece origin is set for another file before machining, the origin coordinates previously set for the first file will be overwritten.</li><li>Machining Assistance: Supports laser tracing and surface leveling auxiliary functions to help confirm the machining range and detect workpiece surface deviations before machining, optimizing machining preparation. The 4-Axis Machining Mode does not currently support machining assistance.<ul><li>Laser Tracing: Enabled by default. After setting the workpiece origin, the system automatically performs laser tracing. Laser tracing can also be triggered manually after workpiece centering is completed, provided the spindle is idle.</li><li>Surface Leveling: Automatically detects workpiece surface deviations and compensates for clamping and stock deformation errors to improve machining precision. The workpiece origin must be set before use.</li></ul></li><li>Start Processing: Click <b>Start Processing</b> to send the machining file to the device and begin machining.</li></ol></td>
 </tr>
 </tbody></table>
 
