@@ -66,12 +66,37 @@ Click **Open** to open a local file. Supports all NestStudio files, 3D files, an
 
 
 
+<table style="border-collapse:collapse;width:auto;max-width:100%;table-layout:auto;color:#222;line-height:1.6;margin-left:auto;margin-right:auto;">
+<thead><tr>
+<th style="border:1px solid #333;padding:6px 10px;background:#becddc;color:#222;font-weight:400;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">No.</th>
+<th style="border:1px solid #333;padding:6px 10px;background:#becddc;color:#222;font-weight:400;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Feature</th>
+  <th style="border:1px solid #333;padding:6px 10px;background:#becddc;color:#222;font-weight:400;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Description</th>
+</tr></thead><tbody>
+<tr>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">1</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Top Menu Bar</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Includes Home, New Project, Import Drawing, Export Program, Save File, E-Stop, Account Settings, and Settings</td>
+</tr>
+<tr>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">2</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Left Menu Bar</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Includes Home, Recent Files, Creative Workshop, User Guide and WorksBase</td>
+</tr>
+<tr>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">3</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Open/New project</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Open local files or create a new project</td>
+</tr>
+<tr>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">4</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Recently opened</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Quick access to recently saved files</td>
+</tr>
+<tr>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">5</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Popular Models</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Browse popular models and open files directly</td>
+</tr>
+</tbody></table>
 
-| **No.** | **Feature**          | **Description**                                                                                                   |
-| :-- | :--------------- | :--------------------------------------------------------------------------------------------------- |
-| 1   | Main Toolbar     | Includes HOME, New Project, Import Drawing, Export Program, Save File, E-Stop, Account Settings, and Settings |
-| 2   | Menu Bar         | Includes Home, Recent Files, Creative Workshop, User Guide and WorksBase          |
-| 3   | Open/New project | Open local files or create a new project                                                                |
-| 4   | Recently opened  | Quick access to recently saved files                                                                    |
-| 5   | Popular Models   | Browse popular models and open files directly                                                           |
 
