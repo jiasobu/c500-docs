@@ -1,4 +1,4 @@
-### Top Toolbar
+### Top Menu Bar
 
 
 **New Project**
@@ -6,7 +6,7 @@
 1. Click **Menu > New Project**, or click the **New Project** in the upper-right corner of the Home page to create a new project.
 2. Select the machining mode based on the workpiece features.
 
-![](../../../../assets/neststudio/选择加工模式-en.png)
+<p align="center"><img src="https://docs.worksbase.com/neststudio/英文/选择加工模式-en.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
    
 
 **Open Project**
@@ -31,6 +31,7 @@ Click **Save Project As** to save the current project as a separate file with a 
 Click **Import** to select the type of file to be imported:
 
 - Import 3D model (STL/STEP)
+- Import Image (JPG/PNG/WebP)
 - Import G-code file
 
 Users can also drag and drop target files directly from their desktop into the software workspace for a quick import.
@@ -44,13 +45,13 @@ Click **Export Gcode** to export the finalized data into a G-code machining file
 
 **Software Settings**  
 
-Customize software preferences according to user requirements.
+Supports changing the interface language, checking for software updates, and viewing keyboard shortcuts.
 
 
 
 **Messages**
 
-Click **Notice** on the right side of the top toolbar to view various messages, including activity updates, interaction messages, and system notifications.
+Click **Notice** on the right side of the top menu bar to view various messages, including activity updates, interaction messages, and system notifications.
 
 
 **Account Login**
