@@ -1,6 +1,6 @@
 ### Preview Page
 
-Click **Preview** in the center of the top toolbar to enter the Preview interface. Users can review the generated toolpath effects, strategy parameters, and machining paths, and proceed directly to machining or export the G-code file.
+Click **Preview** in the center of the top menu bar to enter the Preview interface. Users can review the generated toolpath effects, strategy parameters, and machining paths, and proceed directly to machining or export the G-code file.
 
 
 <p align="center"><img src="https://docs.worksbase.com/neststudio/英文/previewpage-en.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
@@ -50,6 +50,11 @@ Click **Preview** in the center of the top toolbar to enter the Preview interfac
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">8</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Final effect preview</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Preview the rendered result after machining.</td>
+</tr>
+<tr>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">9</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Machining</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Click <b>Machining</b> when the device is connected.</td>
 </tr>
