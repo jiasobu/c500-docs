@@ -40,11 +40,16 @@ Click **Device Status** in the left sidebar of the device page to monitor the ma
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">6</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Device Diagnostic Commands</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Send diagnostic commands to test the machine.</td>
+</tr>
+<tr>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">7</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Console</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Debug machine or workpiece coordinates, set machine home, check workpiece zero, and adjust spindle speed and feed rate.</td>
 </tr>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">7</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">8</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Fast Setup</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Quickly control various machine functions, including the lighting, coolant, air purification system, spindle cooling, worktable cleaning, tool magazine door, collet, and chip auger. The chip auger can also be set to rotate in reverse.</td>
 </tr>
