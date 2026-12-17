@@ -2,7 +2,7 @@
 
 After generating the toolpath, use Simulation Preview to inspect the toolpath and machining process. The machining risk report can also be reviewed to identify potential issues in advance and optimize the machining strategy.
 
-In 3-axis machining mode, when multiple faces are created, switch between them to view the material removal simulation for each face.
+In 3-Axis machining mode, when multiple faces are created, switch between them to view the material removal simulation for each face.
 
 
 #### Simulation Preview Access
