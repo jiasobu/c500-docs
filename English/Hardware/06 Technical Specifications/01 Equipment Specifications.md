@@ -4,16 +4,16 @@
 
 | Item                       | Specification                                  |
 | -------------------------- | ---------------------------------------------- |
-| Net Weight                 | 130 kg                                         |
+| Net weight                 | 130 kg                                         |
 | Dimensions                 | 550 × 590 × 744 mm                             |
-| XYZ Travel                 | 240 × 210 × 132 mm                             |
-| Positioning Accuracy       | ± 0.02 mm                                      |
-| Repeatability Accuracy     | ± 0.008 mm                                     |
-| Spindle Speed              | Max. 18,000 r/min                              |
-| Tool Magazine              | 5-station ATC with integrated Auto Tool Setter |
-| Auto Tool Setting Accuracy | ± 0.005 mm                                     |
-| Operating Noise Level      | ≤ 70 dB (Aluminum alloy cutting)               |
-| Continuous Operation Time  | ≥ 8 h                                          |
+| XYZ travel                 | 240 × 210 × 132 mm                             |
+| Positioning accuracy       | ± 0.02 mm                                      |
+| Repeatability accuracy     | ± 0.008 mm                                     |
+| Spindle speed              | Max. 18,000 r/min                              |
+| Tool magazine              | 5-station ATC with integrated Auto Tool Setter |
+| Auto tool setting accuracy | ± 0.005 mm                                     |
+| Operating noise level      | ≤ 70 dB (Aluminum alloy cutting)               |
+| Continuous operation time  | ≥ 8 h                                          |
 | Footprint                  | 550 (X) × 590 (Y) mm                           |
 
 ### Test Methodology and Notes
