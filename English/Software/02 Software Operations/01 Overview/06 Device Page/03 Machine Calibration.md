@@ -1,6 +1,6 @@
 #### Machine Calibration
 
-Click **Machine Calibration** in the left sidebar of the device page. The machine calibration page contains two subpages: Device Status and Device Calibration, for viewing device status parameters and performing calibration operations.
+Click **Machine Calibration** in the left sidebar of the device page. The machine calibration page contains two subpages: Device Status and Equipment Calibration, for viewing device status parameters and performing calibration operations.
 
 
 <p align="center"><img src="https://docs.worksbase.com/neststudio/英文/设备-机器校准-设备校准-en.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
