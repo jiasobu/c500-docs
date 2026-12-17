@@ -15,17 +15,17 @@ Click **Prepare** to enter the ready interface, where users can precisely adjust
 </tr></thead><tbody>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">1</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Top Menu Bar</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Top menu bar</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Includes Home, File Menu, Open file, Settings, Help, Messages, Account Login, Minimize, and Close software; Prepare page, Preview page, and Device page.</td>
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">2</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Project Files</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Project files</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Lists currently created projects and the project being operated on; allows for quick creation of new projects.</td>
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">3</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Connect Device</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Connect device</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">1. Displays the current device connection status.<br>2. If the device is not connected, click <b>Disconnected</b> and select a wired or wireless connection method.</td>
 </tr>
 <tr>
@@ -36,11 +36,11 @@ Click **Prepare** to enter the ready interface, where users can precisely adjust
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">5</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Type</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;"><p>The machining type options change automatically based on the selected machining mode. (4-Axis Rotary Relief Machining does not support setting the machining type.)</p><ul><li><b>Enable Pocketing Mode</b> (supported by both 3-Axis Standard Part and 3-Axis Relief): A machining method that leaves support material in place, connecting the model to the outer material. It is not limited by fixture types but results in greater material waste.</li><li><b>Outside-In Milling</b> (only supported by 3-Axis Standard Part): Mill the model inward from the outer edge of the material to minimise material waste. However, clamping options are limited (typically to vise clamping). Check that the model still has a suitable clamping area after flipping. Supports remaining stock preview.</li><li><b>Carved Surface</b> (only supported by 3-Axis Relief): Relief machining is performed only on the top surface of the material, without machining the outer contour. This helps prevent tool collisions with fixtures such as side clamps and allows the material dimensions to closely match the model dimensions.</li></ul></td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;"><p>The machining type options change automatically based on the selected machining mode. (4-Axis Rotary Relief Machining does not support setting the machining type.)</p><ul><li><b>Enable Pocketing Mode</b> (supported by both 3-Axis standard part and 3-Axis relief): A machining method that leaves support material in place, connecting the model to the outer material. It is not limited by fixture types but results in greater material waste.</li><li><b>Outside-In Milling</b> (only supported by 3-Axis standard part): Mill the model inward from the outer edge of the material to minimise material waste. However, clamping options are limited (typically to vise clamping). Check that the model still has a suitable clamping area after flipping. Supports remaining stock preview.</li><li><b>Carved Surface</b> (only supported by 3-Axis relief): Relief machining is performed only on the top surface of the material, without machining the outer contour. This helps prevent tool collisions with fixtures such as side clamps and allows the material dimensions to closely match the model dimensions.</li></ul></td>
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">6</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Process Tree</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Process tree</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Level 1: Project.<br>Level 2: Model, Material, Fixture, Machining Surface Settings.<br>Level 3: Operations (divided into primary and secondary operations).</td>
 </tr>
 <tr>
@@ -50,7 +50,7 @@ Click **Prepare** to enter the ready interface, where users can precisely adjust
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">8</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Top Toolbar</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Top toolbar</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Provides quick access to common operations during project editing and machining preparation, including file and tool configuration, model management, and custom operations.<ul><li><b>File Tool Configuration</b>: Supports project file management and machining tool configuration.</li><li><b>Model Management</b>: Supports model importing, model setup, and other model-related operations.</li><li><b>Machining Setup</b>: Supports workpiece origin setting, machining face selection, model repair, one-click adaptive sizing, and support settings.</li><li><b>Custom Operation</b>: Supports creating machining operations based on machining requirements, including planar milling, surface milling, drilling, thread, chamfer, corner cleanup, contour, pocket, and avoidance zone.</li><li><b>Fixture Detection</b>: Supports identifying the current workholding method to provide a basis for subsequent machining setup.</li></ul></td>
 </tr>
 <tr>
@@ -60,7 +60,7 @@ Click **Prepare** to enter the ready interface, where users can precisely adjust
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">10</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Material Size</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Material size</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Displays the material view.</td>
 </tr>
 <tr>
@@ -70,14 +70,14 @@ Click **Prepare** to enter the ready interface, where users can precisely adjust
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">12</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">View Cube</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">View cube</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">
   <p>View Operations:<ul><li>Hold down the left mouse button and drag within the cube to rotate the view and pan it.</li><li>Click the <b>ISO</b> below to quickly switch the view direction.</li><li>View orientations include 3D, front, back, left, right, top, and bottom.</li></ul></p>
   <p>View Controls:<ul><li>Perspective/Orthographic Toggle: Click to toggle between perspective and orthographic views, or press P to toggle between them.</li><li>Reset: Click to restore the canvas perspective and zoom ratio to the initial state.</li><li>Pan Canvas: Click the <b>Hand</b> button, then hold down the left mouse button and drag to pan the canvas. Press Esc to exit pan mode.</li></ul></p></td>
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">13</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Create Toolpath</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Create toolpath</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Click <b>Create Toolpath</b> to generate and preview the toolpath for the model.</td>
 </tr>
 </tbody></table>
@@ -97,28 +97,28 @@ Available operations (e.g. model management, machining settings, and operation t
 <th style="border:1px solid #333;padding:6px 10px;background:#becddc;color:#222;font-weight:400;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Function Description</th>
 </tr></thead><tbody>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">File Tool Configuration</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">All Modes</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">File tool configuration</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">All modes</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Supports project file management and machining tool configuration.</td>
 </tr>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Model Management</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">All Modes</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Model management</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">All modes</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Supports model import and adjustment of position, rotation, dimensions, and alignment.</td>
 </tr>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Fixture Detection</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;"><ul><li>3-Axis Standard Part</li><li>3-Axis Relief</li></ul></td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Fixture detection</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;"><ul><li>3-Axis standard part</li><li>3-Axis relief</li></ul></td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Supports identifying the current fixture to provide a basis for subsequent machining setup.</td>
 </tr>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Machining Settings</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">All Modes</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;"><p>Basic Functions: Origin setting, model repair, auto fit size.</p><p>Mode-Specific Functions:<ul><li>3-Axis Standard Part: Machining faces selection, support setting.</li><li>3-Axis Relief: Machining faces selection, support setting, model simplification.</li><li>4-Axis Rotary Relief: Machining faces selection, base setting, model simplification.</li></ul></p></td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Machining settings</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">All modes</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;"><p>Basic Functions: Origin setting, model repair, auto fit size.</p><p>Mode-Specific Functions:<ul><li>3-Axis standard part: Machining faces selection, support setting.</li><li>3-Axis relief: Machining faces selection, support setting, model simplification.</li><li>4-Axis rotary relief: Machining faces selection, base setting, model simplification.</li></ul></p></td>
 </tr>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Custom Operation</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">3-Axis Standard Part</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Custom operation</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">3-Axis standard part</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Supports creating planar milling, surface milling, drilling, thread, chamfer, corner clearup, contour, pocketing, and avoidance zone based on machining requirements.</td>
 </tr>
 </tbody></table>
