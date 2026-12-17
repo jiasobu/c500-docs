@@ -23,7 +23,7 @@ Click **Device Information** in the left sidebar of the device page to view basi
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">2</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Automation Settings</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Supports enabling or disabling safe mode, homing the machine at startup, automatically homing after machining, and cleaning the worktable after machining. Also supports one-click reset of the tool magazine door angle.</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Supports enabling or disabling safe mode, automatically homing after machining, and cleaning the worktable after machining. Also supports one-click reset of the tool magazine door angle.</td>
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">3</td>

@@ -1,6 +1,6 @@
 #### Tool Management
 
-Click **Tool Management** in the left sidebar of the device page to read tool information with one click, configure tool parameters, perform tool setting, tool changes, and tool returns, reset the tool changer's zero position, and configure tool radius compensation.
+Click **Tool Management** in the left sidebar of the device page to read tool information with one click, configure tool parameters, perform tool setting, tool changes, and tool returns, reset the tool changer's zero position, and configure tool wear compensation.
 
 
 <p align="center"><img src="https://docs.worksbase.com/neststudio/英文/刀具管理-en.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
@@ -35,8 +35,8 @@ Click **Tool Management** in the left sidebar of the device page to read tool in
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">5</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Tool Radius Compensation</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Supports setting the tool radius compensation value within a range of -0.2 to 0.2 mm.</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Tool Wear Compensation</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Supports setting the tool wear compensation value within a range of -0.2 to 0.2 mm.</td>
 </tr>
 </tbody></table>
 

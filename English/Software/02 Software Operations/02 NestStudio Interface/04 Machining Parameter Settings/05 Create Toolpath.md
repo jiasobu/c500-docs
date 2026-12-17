@@ -26,18 +26,6 @@ In the Create Toolpath settings dialog, machining parameters can be adjusted as 
 **One-Click SmartPath**
 <!-- /mdwb:figure -->
 
-
-
-**Machining Mode Settings**
-
-The machining mode is enabled by default with the Pocketing Mode, which allows to configure the pocketing support parameters. When disabled, the system switches to Outside-to-Inside Milling Mode.
-  
-![](https://docs.worksbase.com/neststudio/%E8%8B%B1%E6%96%87/machining-mode-settings-en.png)<!-- publication-image: {width=12cm} -->
-
-<!-- mdwb:figure id=e38befd19938d1c9 -->
-**Machining Mode Settings**
-<!-- /mdwb:figure -->
-
   
 
 **Automatic Face Flipping**
