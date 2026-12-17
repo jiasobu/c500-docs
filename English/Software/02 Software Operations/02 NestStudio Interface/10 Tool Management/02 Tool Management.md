@@ -13,18 +13,19 @@
 </tr></thead>
 <tbody>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Tool Setting / Tool Change / Tool Return</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Tool setting / Tool change / Tool return</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Provides tool setting, tool change, and tool return functions to facilitate tool replacement and calibration.</td>
 </tr>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Reset Tool Changer Zero Position</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Reset tool changer zero position</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Recalibrates the tool magazine's reference position. Ensure the tool magazine area is clear of obstacles to prevent collisions.</td>
 </tr>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Tool Wear Compensation</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Tool wear compensation</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Supports setting the tool wear compensation value within a range of -0.2 to 0.2 mm to correct tool diameter deviations during machining and maintain machining accuracy.</td>
 </tr>
 </tbody></table>
+
 
 
 
