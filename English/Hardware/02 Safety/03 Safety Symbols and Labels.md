@@ -13,7 +13,7 @@ All safety labels of the machine are permanent warning components. The user shal
 | ![](../../../assets/06_laser_marking-99a6ad58a8ea.png)<!-- publication-image: {width=3cm} --><br> | On the machining cover | Laser identification and parameters.                         |
 | ![](../../../assets/07_small_laser_warning-1b5ba568b704.png)<!-- publication-image: {width=3cm} --> | Laser module cover     | From left to right: laser warning label; Class 4 laser product; avoid eye or skin exposure to direct or scattered laser radiation. |
 | ![](../../../assets/04_injury_warning-e09063580974.png)<!-- publication-image: {width=3cm} --> | Chip outlet            | Pinch hazard warning label.                                  |
-| ![](../../../assets/04_injury_warning-e09063580974.png)<!-- publication-image: {width=3cm} --> | On the 4th-axis        | Keep hands away from the fourth axis.                        |
+| ![](../../../assets/04_injury_warning-e09063580974.png)<!-- publication-image: {width=3cm} --> | On the 4th-Axis        | Keep hands away from the fourth axis.                        |
 | ![](../../../assets/04_injury_warning-e09063580974.png)<!-- publication-image: {width=3cm} --> | On the machine vise    | Keep hands away from the machine vise.                       |
 | ![](../../../assets/Machine_Nameplate-9f45ecbacc23.png)<!-- publication-image: {width=3cm} --> | Near the power inlet   | Provides machine identification and certification information. |
 
