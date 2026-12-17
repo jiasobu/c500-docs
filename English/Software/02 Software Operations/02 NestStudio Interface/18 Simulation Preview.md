@@ -32,7 +32,7 @@ The simulation preview plays in the machining sequence of the selected faces. Th
 <tbody>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">1</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Multi-surface Toolpath Preview</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Multi-surface toolpath preview</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Supports switching between machining surfaces (Top/Bottom) to view toolpaths and check the toolpath planning for different surfaces.</td>
 </tr>
 <tr>
@@ -47,7 +47,7 @@ The simulation preview plays in the machining sequence of the selected faces. Th
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">4</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Toolpath Check Report</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Toolpath check report</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">The toolpath check report is displayed on the right. It supports checking for risks such as collisions, over-cuts, or under-cuts in the toolpath, assisting in evaluating toolpath safety and the precision of the machining results.</td>
 </tr>
 </tbody></table>
