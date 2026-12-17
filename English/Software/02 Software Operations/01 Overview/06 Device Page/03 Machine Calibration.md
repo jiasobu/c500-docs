@@ -16,12 +16,12 @@ Click **Machine Calibration** in the left sidebar of the device page. The machin
 <tbody>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">1</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Device Status</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Device status</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">View spindle core status, actual feed rate and spindle speed, machine coordinates and workpiece coordinates, machine connection status, current tool number, and auxiliary module status.</td>
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">2</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Equipment Calibration</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Equipment calibration</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Supports probe extension and retraction, offset queries, XYZ deviation calculation and writing, as well as L-shaped locating fixture calibration.</td>
 </tr>
 </tbody></table>

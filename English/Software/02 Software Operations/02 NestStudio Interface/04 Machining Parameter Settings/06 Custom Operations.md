@@ -17,12 +17,12 @@ Nine operation types are available: planar milling, surface milling, drilling, t
 </tr></thead>
 <tbody>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Planar Milling</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Planar milling</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Quickly mills the top surface of the stock down to the model's top surface for rapid planar machining.</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Large-Diameter Flat-End Mill</td>
 </tr>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Surface Milling</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Surface milling</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">For machining complex 3D surfaces. Select a surface when creating the operation, with support for 3D offset and 3D contour toolpaths.</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Ball-Nose End Mill</td>
 </tr>
@@ -42,7 +42,7 @@ Nine operation types are available: planar milling, surface milling, drilling, t
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Chamfer Mill / Flat-End  Mill</td>
 </tr>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Corner Cleanup</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Corner cleanup</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">For removing residual material from previously machined areas. Select the contour area from the previous operation.</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Smaller-Diameter Flat-End Mill</td>
 </tr>
@@ -57,7 +57,7 @@ Nine operation types are available: planar milling, surface milling, drilling, t
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Flat End Mill</td>
 </tr>
 <tr>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Avoidance Zone</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Avoidance zone</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Select a surface and avoidance area. The tool mills downward while avoiding the designated area.</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Flat End Mill</td>
 </tr>

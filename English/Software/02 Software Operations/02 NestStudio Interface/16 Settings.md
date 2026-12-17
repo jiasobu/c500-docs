@@ -20,12 +20,12 @@ Click **Settings** in the top menu bar to switch the interface language, check f
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">2</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Automatic  Updates</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Automatic updates</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">When enabled, the software automatically checks for new versions at startup to obtain feature updates and bug fixes. When disabled, users need to click <b>Check for Updates</b> manually.</td>
 </tr>
 <tr>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">3</td>
-<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Check for Updates</td>
+<td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Check for updates</td>
 <td style="border:1px solid #333;padding:8px 10px;text-align:left;vertical-align:middle;overflow-wrap:anywhere;">Manually checks whether the current software version is up to date. If a new version is detected, users can update the software according to the prompts.</td>
 </tr>
   <tr>

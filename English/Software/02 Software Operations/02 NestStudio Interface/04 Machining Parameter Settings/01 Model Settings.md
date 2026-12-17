@@ -1,7 +1,7 @@
 #### Model Settings
 
 
-On the Prepare page, click **Model** in the process tree on the left or on the workbench to open the **Model** Settings panel. Adjust the model's dimensions, position, rotation, and alignment as needed.
+On the Prepare page, click **Model** in the process tree on the left or on the workbench to open the **Model** Settings panel. Adjust the model's dimensions, position, and rotation as needed.
 
 <div class="c500-callout c500-callout-note" style="position:relative;border:1px solid #2e9d62;border-left:6px solid #2e9d62;border-radius:3px;margin:22px 0 16px;padding:16px 18px 12px;background:#fff;">
 <div style="position:absolute;top:-14px;left:10px;background:#fff;border:1px solid #2e9d62;border-radius:2px;padding:2px 10px;color:#2e9d62;font-weight:700;line-height:22px;">ⓘ Note</div>
