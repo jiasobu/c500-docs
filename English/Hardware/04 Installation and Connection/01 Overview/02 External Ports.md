@@ -28,7 +28,7 @@
 | **No.** | **Interface**                    | **Functional Description**                                   |
 | ------- | -------------------------------- | ------------------------------------------------------------ |
 | 9       | **Air port (Machining Area)**    | Provides compressed air for spindle air blast, tool cleaning, or pneumatic fixtures to ensure machining stability and cleanliness. |
-| 10      | **4th-axis port**                | Connects an external 4th-Axis rotary table for workpiece indexing or continuous multi-sided machining, expanding the machine's machining capabilities and process range. It can also connect to an external vise to provide more workholding options. |
+| 10      | **4th-Axis port**                | Connects an external 4th-Axis rotary table for workpiece indexing or continuous multi-sided machining, expanding the machine's machining capabilities and process range. It can also connect to an external vise to provide more workholding options. |
 | 11      | **Right-Side monitoring camera** | Monitors the machining process in real time to help prevent machining accidents. |
 
 
