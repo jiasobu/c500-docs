@@ -1,7 +1,11 @@
 ## Creating a New Project
 
-Click **New Project** to open the drop-down menu, then select the machining mode based on the workpiece feature.
+1. Click **Menu > New Project** on the top menu bar, or click **New Project** in the upper-right corner of the home page.
 
-![](https://docs.worksbase.com/neststudio/%E8%8B%B1%E6%96%87/%E5%88%9B%E5%BB%BA%E6%96%B0%E9%A1%B9%E7%9B%AE-en.png)<!-- publication-image: {width=12cm} -->
+<p align="center"><img src="https://docs.worksbase.com/neststudio/英文/创建新项目-en.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
+
+2. Select the machining mode based on the workpiece features.
+
+<p align="center"><img src="https://docs.worksbase.com/neststudio/英文/选择加工模式-en.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
 
 

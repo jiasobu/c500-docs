@@ -2,21 +2,17 @@
 
 Before starting machining, configure the material, model, and machining parameters as required:
 
-1. Click **Model** in the process tree on the left or on the workbench to open the **Model** Settings panel. Adjust the model's dimensions, position, rotation, and alignment as needed.
+1. Click **Model** in the process tree on the left or on the workbench to open the **Model** Settings panel. Adjust the model's dimensions, position, and rotation as needed.
 
-![](https://docs.worksbase.com/neststudio/%E8%8B%B1%E6%96%87/model-settings-en.png)<!-- publication-image: {width=12cm} -->
+<p align="center"><img src="https://docs.worksbase.com/neststudio/英文/model-settings-en.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
 
-2. Click **Material Size** in the process tree on the left to open the Stock Settings panel and configure the origin position, material dimensions, and material type.
+2. Click **Material Size** in the process tree on the left to open the Material Settings panel and configure the material shape, material size, and material type.
 
-![](https://docs.worksbase.com/neststudio/%E8%8B%B1%E6%96%87/material-size-en.png)<!-- publication-image: {width=12cm} -->
+<p align="center"><img src="https://docs.worksbase.com/neststudio/英文/material-size-en.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
 
-3. Click **Fixture** in the process tree on the left, then select the fixture type from the drop-down menu on the right. The workbench will automatically render the corresponding fixture model and adjust the fixture's clamping opening to fit the current stock dimensions.
+3. Click **Fixture** in the process tree on the left, then select the fixture type from the drop-down menu on the right. The workbench will automatically render the corresponding fixture model and adjust the fixture's clamping opening to fit the current material dimensions.
 
-![](https://docs.worksbase.com/neststudio/%E8%8B%B1%E6%96%87/fixture-settings-en.png)<!-- publication-image: {width=12cm} -->
-
-4. Click **Create Toolpath**, the system automatically generates a "One-Click SmartPath" process card. No manual tool or machining parameter configuration is required for the initial machining operation.
-
-![](https://docs.worksbase.com/neststudio/%E8%8B%B1%E6%96%87/oneclick-smartpath-en.png)<!-- publication-image: {width=12cm} -->
+<p align="center"><img src="https://docs.worksbase.com/neststudio/英文/fixture-settings-en.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
 
 
 

@@ -1,8 +1,8 @@
 ## Importing Model Files
 
-Users can import model files by dragging and dropping them into the software interface, or by clicking **Import** in the top toolbar.
+Import a model file by dragging and dropping it into the software interface, or by clicking **Menu > Import** on the top menu bar and selecting the desired file.
 
-![](https://docs.worksbase.com/neststudio/%E8%8B%B1%E6%96%87/%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F-en.png)<!-- publication-image: {width=12cm} -->
+<p align="center"><img src="https://docs.worksbase.com/neststudio/英文/文件格式-en.png" alt="" width="480" style="max-width:100%; height:auto;"></p>
 
 
 
