@@ -19,11 +19,8 @@ Before installation, prepare the following materials and tools: flat panel clamp
 | 3   | Auxiliary Spacer Block |
 
 
-
-> [!caution] Caution
->
-> - Tighten the mounting screws with appropriate force. Do not over-tighten them, as this may damage the threads on the worktable or clamp plates.  
-> - Ensure the clamp plates remain parallel after installation to prevent uneven clamping force or machining deviation.  
-> - Avoid direct contact between the clamp plates and the workpiece. Use a soft cloth or protective pad to prevent surface scratches.
-
+<div class="c500-callout c500-callout-caution" style="position:relative;border:1px solid #ed8b00;border-left:6px solid #ed8b00;border-radius:3px;margin:25px 0 16px;padding:1px 18px 12px;background:#fff;">
+<div style="position:absolute;top:-14px;left:10px;background:#fff;border:1px solid #ed8b00;border-radius:2px;padding:2px 10px;color:#ed8b00;font-weight:700;line-height:22px;">⚠ Caution</div>
+<div style="padding-top:0px;line-height:1.75;color:#333;"><br>- Tighten the mounting screws with appropriate force. Do not over-tighten them, as this may damage the threads on the worktable, clamps, or clamp plates.<br>- Ensure that the clamp plates remain parallel after installation to prevent uneven clamping force or machining position deviations.<br>- Avoid damaging the workpiece surface directly with the clamp plates. If necessary, place a soft cloth or protective pad at the contact points.<br>- Before machining, verify that the clamps, fasteners, and workpiece are securely fixed and will not interfere with the travel path of the spindle, cutting tool, or probe.</div>
+</div>
 
