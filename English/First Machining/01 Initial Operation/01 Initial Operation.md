@@ -1,5 +1,5 @@
 # Initial Operation
 
-Before starting machining, complete the following workflow to generate the machining file and prepare the device for operation.
+Before machining, follow the steps below to generate the machining file and prepare the machine for operation.
 
 
