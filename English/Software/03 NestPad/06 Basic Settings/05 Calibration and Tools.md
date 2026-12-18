@@ -41,13 +41,13 @@ Probe calibration corrects probe offsets along the X, Y, and Z axes to improve t
 
 **Tools and Materials**
 
-- Aluminum blank for calibration, at least 50 × 50 × 20 mm
+- Steel blank for calibration, at least 50 × 50 × 20 mm
 - 6 mm flat end mill installed in tool position T1
 - Soft brush or vacuum cleaner for removing chips and dust from the groove in the blank and around the probe
 
 **Calibration Procedure**
 
-1. Secure the aluminum calibration blank (at least 50 × 50 × 20 mm) on the worktable. Ensure it is firmly clamped and that a 6 mm flat end mill compatible with the calibration program is installed in tool position T1.
+1. Secure the steel calibration blank (at least 50 × 50 × 20 mm) on the worktable. Ensure it is firmly clamped and that a 6 mm flat end mill compatible with the calibration program is installed in tool position T1.
 
 ![](../../../../assets/nestpad/%E6%8E%A2%E9%92%88%E6%A0%A1%E5%87%86-%E8%A3%85%E5%A4%B9%E6%AF%9B%E5%9D%AF%E5%B7%A5%E4%BB%B6.png)<!-- publication-image: {width=12cm} -->
 
