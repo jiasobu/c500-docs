@@ -15,5 +15,5 @@ All safety labels of the machine are permanent warning components. The user shal
 | ![](../../../assets/04_injury_warning-e09063580974.png)<!-- publication-image: {width=3cm} --> | Chip outlet            | Pinch hazard warning label.                                  |
 | ![](../../../assets/04_injury_warning-e09063580974.png)<!-- publication-image: {width=3cm} --> | On the 4th-Axis        | Keep hands away from the fourth axis.                        |
 | ![](../../../assets/04_injury_warning-e09063580974.png)<!-- publication-image: {width=3cm} --> | On the machine vise    | Keep hands away from the machine vise.                       |
-| ![](../../../assets/Machine_Nameplate-9f45ecbacc23.png)<!-- publication-image: {width=3cm} --> | Near the power inlet   | Provides machine identification and certification information. |
+| ![](../../../assets/nameplate.png)<!-- publication-image: {width=3cm} --> | Near the power inlet   | Provides machine identification and certification information. |
 
