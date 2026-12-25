@@ -59,12 +59,11 @@ The supplied accessories are mainly placed in the following packaging boxes. Aft
 
 <p align="center"><b>Figure - Tools & Bits</b></p>
 
-**Standard Material Box**
+**Accessories**
 
-<p align="center" class="c500-figure-block" style="display:block!important;width:100%;text-align:center!important;padding:0!important;margin:1em 0 .35em!important;"><img src="https://docs.worksbase.com/c500-manual/image-5d6da6819ed28e13eadf71796b5d21af9a22e81bb15d330dd434c96a27d989be.jpg" alt="" width="480"  class="c500-figure-image" style="max-width:100%; height:auto;display:inline-block!important;max-width:100%!important;vertical-align:middle;object-fit:contain;width:480px!important;height:auto!important;"></p>
+<p align="center" class="c500-figure-block" style="display:block!important;width:100%;text-align:center!important;padding:0!important;margin:1em 0 .35em!important;"><img src="https://docs.worksbase.com/c500-manual/image-5681c9cdbef92b3127796205f79174ea2d9ce971eb62d508203e3700372bfa95.jpg" alt="" width="480"  class="c500-figure-image" style="max-width:100%; height:auto;display:inline-block!important;max-width:100%!important;vertical-align:middle;object-fit:contain;width:480px!important;height:auto!important;"></p>
 
-<p align="center"><b>Figure - Standard Material Box</b></p>
-
+<p align="center"><b>Figure - Accessories</b></p>
 
 **Maintenance Kit**
 
@@ -72,19 +71,17 @@ The supplied accessories are mainly placed in the following packaging boxes. Aft
 
 <p align="center"><b>Figure - Maintenance Kit</b></p>
 
-
 **Case Accessories**
 
 <p align="center" class="c500-figure-block" style="display:block!important;width:100%;text-align:center!important;padding:0!important;margin:1em 0 .35em!important;"><img src="https://docs.worksbase.com/c500-manual/1-to-2-7c809e816f.png" alt="" width="480"  class="c500-figure-image" style="max-width:100%; height:auto;display:inline-block!important;max-width:100%!important;vertical-align:middle;object-fit:contain;width:480px!important;height:auto!important;"></p>
 
 <p align="center"><b>Figure - Case Accessories</b></p>
 
+**Standard Material Box**
 
-**Accessories**
+<p align="center" class="c500-figure-block" style="display:block!important;width:100%;text-align:center!important;padding:0!important;margin:1em 0 .35em!important;"><img src="https://docs.worksbase.com/c500-manual/image-5d6da6819ed28e13eadf71796b5d21af9a22e81bb15d330dd434c96a27d989be.jpg" alt="" width="480"  class="c500-figure-image" style="max-width:100%; height:auto;display:inline-block!important;max-width:100%!important;vertical-align:middle;object-fit:contain;width:480px!important;height:auto!important;"></p>
 
-<p align="center" class="c500-figure-block" style="display:block!important;width:100%;text-align:center!important;padding:0!important;margin:1em 0 .35em!important;"><img src="https://docs.worksbase.com/c500-manual/image-5681c9cdbef92b3127796205f79174ea2d9ce971eb62d508203e3700372bfa95.jpg" alt="" width="480"  class="c500-figure-image" style="max-width:100%; height:auto;display:inline-block!important;max-width:100%!important;vertical-align:middle;object-fit:contain;width:480px!important;height:auto!important;"></p>
-
-<p align="center"><b>Figure - Accessories</b></p>
+<p align="center"><b>Figure - Standard Material Box</b></p>
 
 #### Standard Edition
 
@@ -99,4 +96,3 @@ The supplied accessories are mainly placed in the following packaging boxes. Aft
 <div style="position:absolute;top:-14px;left:10px;background:#fff;border:1px solid #ed8b00;border-radius:2px;padding:2px 10px;color:#ed8b00;font-weight:700;line-height:22px;">⚠ Caution</div>
 <div style="padding-top:0px;line-height:1.75;color:#333;"><br>- After unpacking, check whether each packaging box is damaged, cracked, damp, deformed, or abnormal. Confirm that no items inside the box are missing or damaged.<br>- Keep all packaging materials and accessory boxes before the installation is completed. They may be used for machine transportation, return, replacement, or after-sales service.</div>
 </div>
-
