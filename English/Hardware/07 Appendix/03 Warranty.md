@@ -1,6 +1,6 @@
 ## Warranty
 
-NestWorks (SHENZHEN NESTWORKS TECHNOLOGY CO., LTID) is committed to providing customers with quality after-sales service. This Limited Warranty Statement explains our after-sales service procedures and how warranty claims are handled. Please note that this statement applies to individual consumers. Warranty rights for business-to-business (B2B) customers are governed by the terms of the separate written agreements entered into with NestWorks.
+NestWorks is committed to providing customers with quality after-sales service. This Limited Warranty Statement explains our after-sales service procedures and how warranty claims are handled. Please note that this statement applies to individual consumers. Warranty rights for business-to-business (B2B) customers are governed by the terms of the separate written agreements entered into with NestWorks.
 
 
 ### Warranty Policy
